@@ -360,3 +360,13 @@ The PR cannot be merged until the scalar padding bug is fixed and RFC 6979 compl
 
 **Errors Encountered/Fixed:**
 4. **Good test coverage** — Tests cover all algorithms, round-trip verification, null handling, and error cases for malformed inputs
+
+## Session: 2026-02-04T00:40:54+02:00
+
+### Task: issue #178
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed RFC 6979 claim for secp256r1** - Corrected the documentation to state that secp256r1 uses random nonces from `crypto/rand`, NOT RFC 6979 deterministic signing. Only secp256k1 (via dcrd) uses RFC 6979.
