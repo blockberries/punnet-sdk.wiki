@@ -153,3 +153,13 @@ Done. Merge conflicts on PR #148 resolved.
 ### Issues Resolved
 1. **Resolved merge conflict** - Merged main into the branch (main had refactored ECDSA keys into `crypto/ecdsa_keys.go`)
 3. **Fixed test assertion** - Updated test to match main's error message format
+
+## Session: 2026-02-03T15:42:37+02:00
+
+### Task: pr_feedback #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Resolved merge conflict** — Main branch had merged PR #150 which refactored the secp256k1/r1 implementation into `crypto/ecdsa_keys.go`. I accepted main's structure and merged my enhancements.
