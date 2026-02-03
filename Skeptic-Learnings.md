@@ -244,3 +244,13 @@ The PR cannot be merged until the blocking issues (1-3) are resolved. The secp25
 
 **Errors Encountered/Fixed:**
 4. **Zeroize Limitations (Low)**: The ineffective zeroize implementation wasn't fixed or documented
+
+## Session: 2026-02-03T15:34:56+02:00
+
+### Task: pr_feedback #150
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed the blocking issue** — Corrected the secp256r1 `Sign()` method documentation:
