@@ -407,3 +407,16 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
 **Errors Encountered/Fixed:**
 | #148 | PR | **No new issues needed** — All concerns tracked (#151, #157, #158, #159). PR has unresolved change requests and merge conflicts. |
 - All blocking concerns resolved
+
+## Session: 2026-02-03T15:39:56+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| RFC 6979 comment incorrect for secp256r1 | ✅ Fixed |
+| Scalar validation missing | ✅ Fixed with test |
+| Signature malleability undocumented | ✅ Fixed |
+| Zeroize limitation undocumented | ✅ Fixed |
