@@ -533,3 +533,13 @@ I've posted a comment on the PR with clear instructions for the author to rebase
 
 **Errors Encountered/Fixed:**
 1. **Code change**: Improved error message specifying valid range `[1, n-1]` and simplified the condition from `d.Sign() <= 0` to `d.Sign() == 0` (equivalent since `SetBytes()` always produces non-negative integers)
+
+## Session: 2026-02-03T18:55:30+02:00
+
+### Task: pr #169
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Thread safety test could use the established `WaitGroup + buffered error channel` pattern for consistency
