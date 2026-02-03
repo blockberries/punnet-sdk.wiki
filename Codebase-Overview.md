@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T15:57:23+02:00
+**Last Updated:** 2026-02-03T15:59:06+02:00
 
 ## Directory Structure
 
@@ -124,6 +124,8 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type failingKeyStore struct {`
 - `type ed25519PublicKey struct {`
 - `type ed25519PrivateKey struct {`
+- `type SerializablePublicKey struct {`
+- `type serializablePublicKeyJSON struct {`
 - `type secp256k1PublicKey struct {`
 - `type secp256k1PrivateKey struct {`
 - `type secp256r1PublicKey struct {`
@@ -134,8 +136,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type CachingKeyStore struct {`
 - `type cacheEntry struct {`
 - `type KeyEntry struct {`
-- `type EncryptedKey struct {`
-- `type KeychainStore struct {`
 
 ## Code Patterns & Conventions
 
