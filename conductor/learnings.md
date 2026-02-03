@@ -108,3 +108,19 @@ I also documented this error handling pattern in the shared knowledge base (`Err
 - **Title**: feat(crypto): add Keyring.Close() with error aggregation for delete failures
   - Error aggregation for partial failures
   - Cache zeroization independent of store errors
+
+## Session: 2026-02-03T11:56:17+02:00
+
+Session: 2026-02-03T09:56:17Z
+
+### Task: pr_rereview #63
+
+**Explicit Learnings:**
+- Critical pattern: crypto operations that touch sensitive material must hold locks for the *entire* operation duration, not just the lookup phase
+- Sign() race fix: hold read lock from start through signing completion to prevent Close() from zeroizing key mid-operation
+- Cache eviction should zeroize, not just delete — evicted keys are still in memory
+
+**Errors Encountered/Fixed:**
+- Original Sign() released cache lookup lock before signing, creating race window with Close()
+- MemoryStore.Get() had similar issue — released read lock before cloning entry
+- Both fixed by holding locks through entire operations
