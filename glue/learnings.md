@@ -52,3 +52,16 @@ The issue was likely created before PR #89 was merged, or as a tracking issue th
 ## Session: 2026-02-03T11:18:34+02:00
 
 PR #62 ToSignDoc Compatibility Fix
+
+## Session: 2026-02-03T11:18:43+02:00
+
+### Task: pr_feedback #62
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+### Issue Fixed
+The PR was failing CI due to a **code incompatibility** introduced when merging from main. PR #58 (merged into main) changed `Transaction.ToSignDoc()` to return `(*SignDoc, error)` instead of just `*SignDoc`, but the integration test file wasn't updated to match.
+Fixed `tests/integration/signing_verification_test.go`:
+2. **Lines 464-470**: Updated `TestNegative_WrongNonce` test to handle the error return and fixed the variable redeclaration issue (`err :=` → `err =`)
