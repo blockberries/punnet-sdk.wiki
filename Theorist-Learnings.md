@@ -254,3 +254,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 **Test Coverage Assessment:** Tests are thorough, covering happy paths, error cases, concurrency, and real-world scenarios (remote signing, 3-of-5 multi-sig).
+
+## Session: 2026-02-03T15:18:10+02:00
+
+### Task: pr_rereview #142
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Explicit error discard** (`_, _ = ParseSignDoc(data)`) — Correct
