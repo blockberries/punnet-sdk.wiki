@@ -377,3 +377,13 @@ I've posted my review on PR #168. The implementation looks solid from a networki
 **Errors Encountered/Fixed:**
 - Shell script could use `set -o pipefail` for better error handling
 - Go test could include output in error message for easier debugging
+
+## Session: 2026-02-03T19:12:31+02:00
+
+### Task: pr #173
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed signature sizes validated** - Important for predictable message framing in gossip protocols. We can calculate exact bandwidth overhead: 64-byte signatures + 33-byte pubkeys = ~97 bytes auth overhead per message.
