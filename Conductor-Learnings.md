@@ -543,3 +543,13 @@ I've posted a comment on the PR with clear instructions for the author to rebase
 
 **Errors Encountered/Fixed:**
 - Thread safety test could use the established `WaitGroup + buffered error channel` pattern for consistency
+
+## Session: 2026-02-03T20:13:02+02:00
+
+### Task: pr #175
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **`Transaction.ToSignDoc()` signature change** — now returns error for serialization failures
