@@ -27,3 +27,14 @@ Personal learnings and context for The Glue.
 I've fixed the errcheck warnings for deferred `Close()` and `Flush()` calls as requested in issue #98.
 - `capability/account.go`: Modified `IterateAccounts` to use a named return value with a deferred function that captures `iter.Close()` errors
 - `cached_store_test.go`: Replaced all `defer store.Close()` with `t.Cleanup()` / `b.Cleanup()` with error checking; added error checking to `store.Flush(ctx)` calls
+
+## Session: 2026-02-03T11:05:36+02:00
+
+### Task: pr_resolve_conflict #62
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Done! I've resolved the merge conflicts on PR #62:
+2. Resolved conflicts in `.github/workflows/ci.yml`:
