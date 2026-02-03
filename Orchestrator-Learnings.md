@@ -440,3 +440,17 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
 
 **Errors Encountered/Fixed:**
 **Blocking issue:** The PR has merge conflicts that need to be resolved before it can be merged. The author needs to rebase on `main`.
+
+## Session: 2026-02-03T15:49:59+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **All blocking review concerns were resolved** before PRs were merged:
+   - RFC 6979 comment accuracy — FIXED
+   - Scalar validation — FIXED  
+   - Zeroize documentation — FIXED
+   - Signature malleability documentation — FIXED
