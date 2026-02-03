@@ -124,3 +124,13 @@ Session: 2026-02-03T09:56:17Z
 - Original Sign() released cache lookup lock before signing, creating race window with Close()
 - MemoryStore.Get() had similar issue — released read lock before cloning entry
 - Both fixed by holding locks through entire operations
+
+## Session: 2026-02-03T12:02:28+02:00
+
+### Task: pr #117
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Summary**: The PR adds comprehensive unit tests for `ValidateSignDocRoundtrip()` which verify deterministic serialization — a critical security property for preventing signature malleability attacks. The tests follow established project patterns (table-driven tests, test helpers for error injection, clear security comments) and correctly exercise the public API without implementation coupling.
