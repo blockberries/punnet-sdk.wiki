@@ -283,3 +283,14 @@ Session: 2026-02-03T11:12:51Z
 
 **Errors Encountered/Fixed:**
 I approved the PR with two non-blocking observations for future consideration: documenting a maximum nonce gap for mempool admission, and thinking about error message portability across SDK implementations.
+
+## Session: 2026-02-03T13:48:06+02:00
+
+### Task: pr #137
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **Concurrency Model**: Uses `sync.RWMutex` consistent with `FileKeyStore`. Lock scoping is correct and addresses the race condition pattern we fixed in PR #127 (holding locks through deep copy operations)
+4. **Testing**: Comprehensive coverage including concurrent access patterns following the `WaitGroup + buffered error channel` pattern
