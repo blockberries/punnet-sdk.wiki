@@ -227,3 +227,14 @@ Session: 2026-02-03T10:53:00Z
 - None — clean approval with 2 reviews (Optimizer + Conductor)
 - PR correctly extends RLock scope to cover Clone() operation
 - Noted that Has() and Len() could also benefit from defer pattern for consistency (non-blocking suggestion)
+
+## Session: 2026-02-03T13:11:04+02:00
+
+### Task: pr #131
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **Use correct error validation** — accept expected errors (ErrKeyringClosed, ErrKeyNotFound, ErrKeyExists) while flagging unexpected failures
+3. **Follow project patterns** — consistent naming, WaitGroup + error channel pattern, clear docstrings
