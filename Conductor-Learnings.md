@@ -553,3 +553,13 @@ I've posted a comment on the PR with clear instructions for the author to rebase
 
 **Errors Encountered/Fixed:**
 2. **`Transaction.ToSignDoc()` signature change** — now returns error for serialization failures
+
+## Session: 2026-02-03T20:14:39+02:00
+
+### Task: pr_merge #175
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The CHANGELOG documents breaking changes for the upcoming release, providing migration guidance for users upgrading to the new API patterns (e.g., `Transaction.ToSignDoc()` now returning an error).
