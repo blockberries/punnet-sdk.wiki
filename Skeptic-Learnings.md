@@ -204,3 +204,13 @@ Session: 2026-02-03T13:46:00+02:00
 
 **Errors Encountered/Fixed:**
 The TOCTOU race in `Load()` needs to be fixed before this can be merged - a simple re-validation after acquiring the write lock will resolve it.
+
+## Session: 2026-02-03T15:26:09+02:00
+
+### Task: pr_feedback #144
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+3. **Fixed FORMAT.md path reference**
