@@ -94,3 +94,17 @@ I've posted my review on PR #131. The tests look solid for verifying race safety
 
 **Errors Encountered/Fixed:**
 3. **Design question**: The validation-before-lock-acquisition pattern in `Store()` could return misleading errors after the store is closed.
+
+## Session: 2026-02-03T13:52:06+02:00
+
+## Session: 2026-02-03T13:52:06+02:00
+
+### Task: pr_rereview #137
+
+**Explicit Learnings:**
+- **Go slice semantics in range loops**: When iterating with `for _, v := range map`, the struct value `v` is copied, but slice fields within the struct still point to the same backing array. This means you CAN modify the underlying array through a range variable copy.
+- **Secure wipe pattern**: The `Wipe()` pattern using `for i := range slice { slice[i] = 0 }` works even on struct copies because it modifies the backing array, not the slice header.
+- **Deep copy pattern**: When storing/loading keys, use `make() + copy()` to create independent backing arrays, ensuring isolation between stored and external keys.
+
+**Errors Encountered/Fixed:**
+I initially thought the Wipe-on-value-copy was a bug, but it's actually fine due to Go's slice semantics. The struct value is copied but slice fields share backing arrays with the original. Key insight: struct copy ≠ slice copy.
