@@ -617,3 +617,15 @@ All follow-up issues from PR #148 are **CLOSED**. The PR has been merged and all
 
 **Errors Encountered/Fixed:**
 The issue was resolved by PR #40 which was merged on 2026-02-03. The follow-up issue #71 for cross-platform build matrix was created during a previous oversight review and has since been closed.
+
+## Session: 2026-02-03T21:10:52+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Issue #71 | CLOSED | Cross-platform build matrix follow-up (already tracked and resolved) |
+- The original issue #52 was resolved by merged PR #40
+**Outcome:** Issue #52 is fully resolved with no untracked work remaining.
