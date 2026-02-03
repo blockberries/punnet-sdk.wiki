@@ -164,3 +164,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **FuzzConcurrentParseSignDoc**: Tests thread-safety with 10 concurrent goroutines parsing the same input. Verifies that all parsers either succeed with identical results or all fail with errors.
+
+## Session: 2026-02-03T13:10:36+02:00
+
+### Task: pr #131
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Correct error space enumeration** - Each test validates exactly the set of valid outcomes given the mutex-based locking strategy
