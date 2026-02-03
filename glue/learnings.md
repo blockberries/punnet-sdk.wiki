@@ -48,3 +48,7 @@ Done! I've resolved the merge conflicts on PR #62:
 
 **Errors Encountered/Fixed:**
 The issue was likely created before PR #89 was merged, or as a tracking issue that got resolved when #89 went in. All acceptance criteria were already met, so I closed it as completed.
+
+## Session: 2026-02-03T11:18:34+02:00
+
+PR #62 ToSignDoc Compatibility Fix
