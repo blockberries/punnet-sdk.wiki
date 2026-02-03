@@ -523,3 +523,13 @@ The PR is in CONFLICTING state. Given the history showing there was a blocking i
 
 **Errors Encountered/Fixed:**
 I've posted a comment on the PR with clear instructions for the author to rebase and resolve conflicts. Once the conflicts are resolved and CI passes, I can proceed with the merge.
+
+## Session: 2026-02-03T15:46:24+02:00
+
+### Task: pr #161
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Code change**: Improved error message specifying valid range `[1, n-1]` and simplified the condition from `d.Sign() <= 0` to `d.Sign() == 0` (equivalent since `SetBytes()` always produces non-negative integers)
