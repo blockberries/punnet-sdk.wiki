@@ -118,3 +118,13 @@ The `ValidateSignDocRoundtrip()` method and `ErrSignDocMismatch` error were alre
 
 **Errors Encountered/Fixed:**
 I noted that both implementations have the same timing behavior regarding length checks (both return early for length mismatches), but this is acceptable for public key comparison where the length is fixed and publicly known.
+
+## Session: 2026-02-03T12:27:05+02:00
+
+### Task: pr #62
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **The API change is mathematically sound** — Returning `(*SignDoc, error)` instead of just `*SignDoc` allows the function to explicitly report failures during message serialization rather than panicking or returning nil.
