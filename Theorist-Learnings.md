@@ -327,3 +327,13 @@ The implementation is mathematically sound, but the documentation accuracy issue
 
 **Errors Encountered/Fixed:**
 2. A straightforward merge commit that resolved import conflicts by keeping both `"math/big"` and `"strings"` imports
+
+## Session: 2026-02-03T15:53:34+02:00
+
+### Task: pr #165
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+This assertion is critical to prove interoperability with other RFC 6979 implementations and catch any subtle implementation errors that might produce deterministic-but-incorrect signatures.
