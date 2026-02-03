@@ -115,3 +115,17 @@ I created Issue #114 for the Sign/Close race but discovered it was already fixed
 | Deferred work in comments | Issue #110 (error aggregation) — already closed, addressed in PR |
 | Unaddressed reviewer feedback | All resolved — 5 approvals from all reviewers |
 - **Blockers**: None — all technical concerns resolved including critical Sign()/Close() race condition
+
+## Session: 2026-02-03T12:16:58+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Technical concerns raised and resolved in-PR:**
+2. ✅ Error aggregation in `Close()` 
+- Issue #110 (error aggregation) — CLOSED, resolved in PR
+- Issue #114 (Sign/Close race) — CLOSED, resolved in PR
+2. Already tracked in existing issues (now closed as resolved)
