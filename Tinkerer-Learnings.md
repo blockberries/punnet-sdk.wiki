@@ -312,3 +312,13 @@ I've posted my re-review on PR #161. The new commit was just a merge from `main`
 **Errors Encountered/Fixed:**
 - Fixed 64-byte signatures help with predictable message framing in gossip protocols
 - Benchmarks don't check errors (nitpick)
+
+## Session: 2026-02-03T15:55:34+02:00
+
+### Task: pr #167
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - Fixed 64-byte signature format is great for message framing in gossip protocols
