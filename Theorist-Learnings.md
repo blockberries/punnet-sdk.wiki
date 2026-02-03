@@ -347,3 +347,14 @@ This assertion is critical to prove interoperability with other RFC 6979 impleme
 
 **Errors Encountered/Fixed:**
 1. **RFC 6979 Invariant Verification**: The test correctly validates the determinism property — for a fixed key and message, `Sign()` must produce identical signatures.
+
+## Session: 2026-02-03T18:56:27+02:00
+
+### Task: pr #169
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Correct invariants** — The function properly chains `GetSignBytes()` → `Sign()` and propagates errors correctly
+3. **Comprehensive tests** — Coverage includes all three algorithms, error paths, determinism verification, thread safety, and JSON serialization
