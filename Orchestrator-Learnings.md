@@ -454,3 +454,16 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
    - Scalar validation — FIXED  
    - Zeroize documentation — FIXED
    - Signature malleability documentation — FIXED
+
+## Session: 2026-02-03T15:51:42+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Issues Closed as Resolved:**
+| #159 | Remove dead code in secp256k1 Verify() | ✅ Fixed in PR #148 — unused variables removed |
+| #160 | Fix "zero allocations" comment | ✅ Fixed in PR #148 — misleading comment removed |
+- **3 issues closed** as resolved in the merged PRs
