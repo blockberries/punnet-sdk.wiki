@@ -108,3 +108,13 @@ The `ValidateSignDocRoundtrip()` method and `ErrSignDocMismatch` error were alre
 
 **Errors Encountered/Fixed:**
 - PR #116 already existed - checked existing work before duplicating effort
+
+## Session: 2026-02-03T12:12:24+02:00
+
+### Task: pr #120
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+I noted that both implementations have the same timing behavior regarding length checks (both return early for length mismatches), but this is acceptable for public key comparison where the length is fixed and publicly known.
