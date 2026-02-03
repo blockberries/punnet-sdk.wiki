@@ -204,3 +204,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **Comment accuracy fixed** — The incorrect "Zero allocations" claim was removed
+
+## Session: 2026-02-03T15:11:38+02:00
+
+### Task: pr #139
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **Silent error handling** — Orphan probe errors are silently ignored, potentially masking keychain issues  
