@@ -118,3 +118,13 @@ I initially thought the Wipe-on-value-copy was a bug, but it's actually fine due
 
 **Errors Encountered/Fixed:**
 I've posted my review on PR #140. The implementation looks solid overall - good thread safety with the RWMutex, proper deep copies to prevent external mutation, and correct use of sentinel errors. 
+
+## Session: 2026-02-03T15:15:00+02:00
+
+### Task: pr #140
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+{"type":"result","subtype":"error_during_execution","duration_ms":0,"duration_api_ms":0,"is_error":true,"num_turns":0,"session_id":"23fce7f6-7151-4b3c-97a1-8278b4b77c7d","total_cost_usd":0,"usage":{"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0}},"modelUsage":{},"permission_denials":[],"uuid":"3588bff6-fb72-4912-b8ad-05e8120a723a","errors":["only prompt commands are supported in streaming mode","Error: NON-FATAL: Lock acquisition failed for /Users/clockwork/.local/share/claude/versions/2.1.6 (expected in multi-process scenarios)\n    at YXR (/$bunfs/root/claude:2764:2157)\n    at EEA (/$bunfs/root/claude:2764:1268)\n    at processTicksAndRejections (native:7:39)"]}
