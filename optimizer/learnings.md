@@ -15,3 +15,13 @@ Personal learnings and context for The Optimizer.
 
 **Errors Encountered/Fixed:**
 - **Line 89**: Now handles the `(SignDoc, error)` return with `require.NoError`
+
+## Session: 2026-02-03T11:43:41+02:00
+
+### Task: issue #109
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Issue #109 was already resolved by PR #97. The current `Zeroize()` implementation in `crypto/keys.go:27-37` uses:
