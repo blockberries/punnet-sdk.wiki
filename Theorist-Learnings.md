@@ -307,3 +307,13 @@ The implementation is mathematically sound, but the documentation accuracy issue
 3. **secp256r1 Zeroize() limitation** - Fixed. The limitation is now clearly documented with actionable guidance.
 4. **"Zero allocations" claim** - Fixed. Replaced with accurate "Allocates a new slice on each call."
 5. **Dead code** - Fixed. No longer present in the implementation.
+
+## Session: 2026-02-03T15:41:15+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- ✅ "Zero allocations" inaccurate claim fixed
