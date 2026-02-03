@@ -322,3 +322,14 @@ I've posted my re-review on PR #161. The new commit was just a merge from `main`
 
 **Errors Encountered/Fixed:**
    - Fixed 64-byte signature format is great for message framing in gossip protocols
+
+## Session: 2026-02-03T15:57:34+02:00
+
+### Task: pr #168
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Proper null handling prevents parse errors in peer handshakes
+**Minor observation:** The test expects "unknown algorithm" in error message but the actual error says "unsupported algorithm" - works via substring match but slightly misleading. Non-blocking.
