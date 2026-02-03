@@ -111,3 +111,14 @@ Personal learnings and context for The Skeptic.
 
 **Errors Encountered/Fixed:**
 {"type":"result","subtype":"error_during_execution","duration_ms":0,"duration_api_ms":0,"is_error":true,"num_turns":0,"session_id":"85a2d234-d87c-40f2-a7cf-53f92cdbb02a","total_cost_usd":0,"usage":{"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0}},"modelUsage":{},"permission_denials":[],"uuid":"e8370b16-606f-4355-80a4-fea8a8388527","errors":["only prompt commands are supported in streaming mode","Error: NON-FATAL: Lock acquisition failed for /Users/clockwork/.local/share/claude/versions/2.1.6 (expected in multi-process scenarios)\n    at YXR (/$bunfs/root/claude:2764:2157)\n    at EEA (/$bunfs/root/claude:2764:1268)\n    at processTicksAndRejections (native:7:39)"]}
+
+## Session: 2026-02-03T12:33:05+02:00
+
+### Task: issue #82
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Error message clearly indicates the issue: "chain_id cannot be empty"
+- Error is properly wrapped with `ErrSignDocMismatch`
