@@ -347,3 +347,13 @@ I've approved PR #148. The main blocker (merge conflict) has been resolved. I no
 
 **Errors Encountered/Fixed:**
 1. **RFC 6979 comment fixed** - The secp256r1 `Sign` method now correctly documents that it uses `rand.Reader` (non-deterministic), contrasting with secp256k1's deterministic RFC 6979 signatures
+
+## Session: 2026-02-03T15:44:37+02:00
+
+### Task: pr #161
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The PR improves the error message for scalar validation and adds comprehensive test coverage for edge cases (zero scalar, curve order, n+1, n-1, minimum value 1, and all-bits-set). It's a focused change that does exactly what it says on the tin.
