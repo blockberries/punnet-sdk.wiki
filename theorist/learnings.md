@@ -154,3 +154,13 @@ I noted that both implementations have the same timing behavior regarding length
 
 **Errors Encountered/Fixed:**
 Issue #91 has been resolved. 
+
+## Session: 2026-02-03T12:52:44+02:00
+
+### Task: issue #92
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **FuzzConcurrentParseSignDoc**: Tests thread-safety with 10 concurrent goroutines parsing the same input. Verifies that all parsers either succeed with identical results or all fail with errors.
