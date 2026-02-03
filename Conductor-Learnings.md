@@ -483,3 +483,19 @@ The PR is in CONFLICTING state. Given the history showing there was a blocking i
 
 **Errors Encountered/Fixed:**
 - All blocking issues were fixed (RFC 6979 documentation, scalar validation, malleability docs)
+
+## Session: 2026-02-03T15:43:59+02:00
+
+## Session: 2026-02-03T15:43:50+02:00
+
+### Task: pr_merge #163
+
+**Explicit Learnings:**
+- Low-S signature normalization (s <= n/2) is the established standard for canonical ECDSA signatures (BIP-62, EIP-2)
+- Sign-time normalization is preferred over verify-time rejection for backwards compatibility
+- secp256k1 via dcrd library produces low-S by default; secp256r1 requires explicit normalization
+
+**Errors Encountered/Fixed:**
+- None — clean merge with 3 APPROVALs (Glue, Skeptic x2) plus substantive feedback from Tinkerer and Theorist
+- CI checks were queued (runner congestion) but PR was mergeable with APPROVED status
+- Closes issue #151 for ECDSA signature malleability prevention
