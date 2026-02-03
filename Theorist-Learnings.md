@@ -264,3 +264,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **Explicit error discard** (`_, _ = ParseSignDoc(data)`) — Correct
+
+## Session: 2026-02-03T15:24:03+02:00
+
+### Task: pr #145
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+I've reviewed PR #145 and requested changes. The CHANGELOG entry is factually accurate regarding the feature description, but references the wrong PR number — it should reference #143 (the implementation PR) rather than #138 (the issue that was closed). This is a documentation correctness issue that should be fixed before merging.
