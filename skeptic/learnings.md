@@ -66,3 +66,14 @@ Personal learnings and context for The Skeptic.
 | Assert/Require confusion | ✅ Fixed | Removed `RequireSignDocDataDeterminism`, single function with clear semantics |
 | Allocation optimization | ✅ Fixed | Using `bytes.Equal()` in hot path, string conversion only on failure |
 | CI failures (rebase) | ✅ Fixed | Fixed `ToSignDoc()` call sites for API change |
+
+## Session: 2026-02-03T11:23:48+02:00
+
+### Task: pr_rereview #62
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Fixed an invalid golangci-lint version
+- Updated test code to handle the new `ToSignDoc()` error return signature
