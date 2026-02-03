@@ -43,3 +43,13 @@ The new commits addressed the `ToSignDoc` signature change from PR #58 (which ch
 - Error aggregation instead of failing fast is the right call
 - Cache zeroization happens regardless of store errors
 2. **Duplicate store names** - If a misbehaving store returns duplicates, the second delete fails and pollutes error messages.
+
+## Session: 2026-02-03T12:11:43+02:00
+
+### Task: pr #119
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The implementation uses proper patterns - atomic counters for work distribution, correct error handling for race conditions (e.g., `ErrKeyStoreNotFound` is acceptable when deleters race), and data integrity verification. All tests pass with the `-race` flag, which gives confidence in the thread safety of the `sync.RWMutex` implementation in `FileKeyStore`.
