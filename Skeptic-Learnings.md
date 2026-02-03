@@ -162,3 +162,13 @@ I investigated and fixed issue #85 - the flaky `TestKeyringConcurrentDeleteGet` 
 
 **Errors Encountered/Fixed:**
 - Include appropriate error handling
+
+## Session: 2026-02-03T13:42:41+02:00
+
+### Task: issue #41
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed data race between Sign() and Close()** (`crypto/keyring.go:383-424`)
