@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T15:35:53+02:00
+**Last Updated:** 2026-02-03T15:41:21+02:00
 
 ## Directory Structure
 
@@ -46,7 +46,9 @@ Agents should reference this instead of re-exploring the codebase for every task
 - github.com/blockberries/cramberry v1.5.6-0.20260202163518-183adeee99b6
 - github.com/cosmos/cosmos-db v1.0.0
 - github.com/cosmos/ics23/go v0.10.0
+- github.com/decred/dcrd/dcrec/secp256k1/v4 v4.4.0
 - github.com/stretchr/testify v1.10.0
+- github.com/zalando/go-keyring v0.2.6
 - golang.org/x/crypto v0.12.0
 - golang.org/x/text v0.33.0
 - al.essio.dev/pkg/shellescape v1.5.1 // indirect
@@ -55,8 +57,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - github.com/cespare/xxhash/v2 v2.1.2 // indirect
 - github.com/cockroachdb/errors v1.8.1 // indirect
 - github.com/cockroachdb/logtags v0.0.0-20190617123548-eb05cc24525f // indirect
-- github.com/cockroachdb/pebble v0.0.0-20220817183557-09c6e030a677 // indirect
-- github.com/cockroachdb/redact v1.0.8 // indirect
 
 ## Source File Inventory
 
@@ -73,6 +73,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/crypto_benchmark_test.go` - package crypto
 - `./crypto/caching_keystore_test.go` - package crypto
 - `./crypto/keys.go` - package crypto
+- `./crypto/keys_test.go` - package crypto
 - `./crypto/ecdsa_keys.go` - package crypto
 - `./crypto/keystore_test.go` - package crypto
 - `./crypto/keyring.go` - package crypto
@@ -90,7 +91,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./types/signdoc_unicode_test.go` - package types
 - `./types/security_test.go` - package types
 - `./types/transaction_signdoc_test.go` - package types
-- `./types/json_string_escape_fuzz_test.go` - package types
 
 ## Key Interfaces & Types
 
@@ -144,7 +144,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **Testing:**
 - Tests in dedicated directory
-- Approximately       65 test files found
+- Approximately       66 test files found
 
 **Configuration:**
 - `Makefile` present
