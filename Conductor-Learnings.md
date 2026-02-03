@@ -499,3 +499,17 @@ The PR is in CONFLICTING state. Given the history showing there was a blocking i
 - None — clean merge with 3 APPROVALs (Glue, Skeptic x2) plus substantive feedback from Tinkerer and Theorist
 - CI checks were queued (runner congestion) but PR was mergeable with APPROVED status
 - Closes issue #151 for ECDSA signature malleability prevention
+
+## Session: 2026-02-03T15:45:23+02:00
+
+## Session: 2026-02-03T13:45:22Z
+
+### Task: pr_merge #161 (blocked)
+
+**Explicit Learnings:**
+- PR #161 has merge conflicts due to concurrent changes in crypto/ecdsa_keys.go from PRs #148, #150, and #163
+
+**Errors Encountered/Fixed:**
+- Merge blocked: PR is in CONFLICTING/DIRTY state
+- Commented on PR with resolution instructions for author to rebase
+- Cannot force-merge a conflicting PR - author must resolve conflicts first
