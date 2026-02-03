@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T15:14:28+02:00
+**Last Updated:** 2026-02-03T15:16:26+02:00
 
 ## Directory Structure
 
@@ -87,10 +87,10 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./types/transaction_signdoc_test.go` - package types
 - `./types/json_string_escape_fuzz_test.go` - package types
 - `./types/verification_test.go` - package types
+- `./types/multisign.go` - package types
 - `./types/e2e_benchmark_test.go` - package types
 - `./types/adversarial_delegation_test.go` - package types
 - `./types/message.go` - package types
-- `./types/deprecation_test.go` - package types
 
 ## Key Interfaces & Types
 
@@ -144,7 +144,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **Testing:**
 - Tests in dedicated directory
-- Approximately       61 test files found
+- Approximately       62 test files found
 
 **Configuration:**
 - `Makefile` present
@@ -176,8 +176,8 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./types/signdoc_unicode_test.go`
 - `./types/security_test.go`
 - `./types/transaction_signdoc_test.go`
+- `./types/multisign.go`
 - `./types/signdoc_fuzz_test.go`
-- `./types/signdoc_determinism_test.go`
 
 ### For Infrastructure Work (Glue)
 - `./Makefile`
