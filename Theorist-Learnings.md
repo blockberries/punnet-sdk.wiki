@@ -224,3 +224,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
    - Lenient error handling during orphan probing (appropriate for repair, suggested logging for observability)
+
+## Session: 2026-02-03T15:14:08+02:00
+
+### Task: pr #142
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Explicit error discard** in the concurrency fuzz test — the `_, _ = ParseSignDoc(data)` pattern correctly documents that the return values are intentionally ignored since the test validates race-freedom, not correctness
