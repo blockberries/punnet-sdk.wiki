@@ -81,3 +81,15 @@ I have approved PR #62. The author successfully addressed all the compilation er
 
 **Errors Encountered/Fixed:**
 | [#110](https://github.com/blockberries/punnet-sdk/issues/110) | Aggregate Close() errors instead of silently ignoring delete failures | P3-low | PR #63 (Theorist, Tinkerer) | security, crypto |
+
+## Session: 2026-02-03T11:51:19+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. Skeptic's Sign()/Close() race condition → **Fixed in PR** (Optimizer addressed it, Skeptic re-approved)
+3. Error aggregation in Close() → Already tracked in Issue #110 (CLOSED) ✅
+I created Issue #114 for the Sign/Close race but discovered it was already fixed in PR #63, so I closed it.
