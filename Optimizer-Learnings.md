@@ -163,3 +163,14 @@ Done. Merge conflicts on PR #148 resolved.
 
 **Errors Encountered/Fixed:**
 1. **Resolved merge conflict** — Main branch had merged PR #150 which refactored the secp256k1/r1 implementation into `crypto/ecdsa_keys.go`. I accepted main's structure and merged my enhancements.
+
+## Session: 2026-02-03T15:46:49+02:00
+
+### Task: issue #157
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Issue #157 was already resolved by PR #148. The implementation is in place:
+    return nil, fmt.Errorf("invalid secp256r1 private key: out of range")
