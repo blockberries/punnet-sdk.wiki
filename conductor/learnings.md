@@ -25,3 +25,16 @@ PR #89 has been approved. The Glue did good work iterating on the feedback — t
 
 **Errors Encountered/Fixed:**
 - Lint/Test failures were pre-existing on main (tracked in issue #79: `signing_verification_test.go` has compile errors due to API changes in `tx.ToSignDoc()`)
+
+## Session: 2026-02-03T11:05:13+02:00
+
+### Task: pr #103
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Production code pattern is sound** - The named return value with deferred error capture correctly handles iterator Close() errors while maintaining interface compatibility with `AccountCapability` and `BalanceCapability`.
+2. **Error precedence is correct** - The `err == nil` check ensures operational errors take precedence over cleanup errors (first error wins).
+3. **Test code is idiomatic** - Using `t.Cleanup()` / `b.Cleanup()` with proper error reporting is the recommended Go testing pattern.
+I also documented this error handling pattern in the shared knowledge base (`Error-Handling-Patterns.md`) for future reference by the team.
