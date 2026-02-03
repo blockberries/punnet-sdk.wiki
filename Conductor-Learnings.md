@@ -563,3 +563,13 @@ I've posted a comment on the PR with clear instructions for the author to rebase
 
 **Errors Encountered/Fixed:**
 The CHANGELOG documents breaking changes for the upcoming release, providing migration guidance for users upgrading to the new API patterns (e.g., `Transaction.ToSignDoc()` now returning an error).
+
+## Session: 2026-02-04T00:51:34+02:00
+
+### Task: pr_merge #180
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Changes**: Fixed documentation in `crypto/crypto_benchmark_test.go` correcting:
