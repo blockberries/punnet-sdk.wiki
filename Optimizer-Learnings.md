@@ -108,3 +108,14 @@ Issue #138 was already resolved by PR #143 which was merged to main. I've verifi
 
 **Errors Encountered/Fixed:**
 Done. Merge conflicts on PR #148 resolved.
+
+## Session: 2026-02-03T15:34:53+02:00
+
+### Task: pr_feedback #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed RFC 6979 comment** — secp256r1 `Sign()` now correctly documents that it uses random nonces (not RFC 6979 deterministic k)
+3. **Fixed allocation comment** — secp256k1 `Bytes()` comment now correctly states it allocates
