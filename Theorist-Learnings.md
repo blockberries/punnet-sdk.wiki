@@ -234,3 +234,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **Explicit error discard** in the concurrency fuzz test — the `_, _ = ParseSignDoc(data)` pattern correctly documents that the return values are intentionally ignored since the test validates race-freedom, not correctness
+
+## Session: 2026-02-03T15:14:23+02:00
+
+### Task: pr #142
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Explicit error ignore** — The `ParseSignDoc` return values are now explicitly ignored with `_, _ =` to satisfy `errcheck`, which is correct since the fuzz test is checking for races, not result correctness.
