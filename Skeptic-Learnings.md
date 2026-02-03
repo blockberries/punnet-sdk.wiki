@@ -297,3 +297,14 @@ The PR cannot be merged until the blocking issues (1-3) are resolved. The secp25
 **Errors Encountered/Fixed:**
 1. **RFC 6979 Comment (CRITICAL)** - Fixed. The secp256r1 Sign() documentation now correctly states it uses random nonces from crypto/rand, not RFC 6979.
 3. **Scalar Validation** - Fixed. `PrivateKeyFromBytes` for secp256r1 now validates the scalar is in range [1, n-1], with corresponding test coverage.
+
+## Session: 2026-02-03T15:40:03+02:00
+
+### Task: issue #157
+
+**Explicit Learnings:**
+**Note:** The validation logic already existed from the PR #148 review - this PR adds the test coverage and improves the error message as requested in the issue.
+
+**Errors Encountered/Fixed:**
+   - Improved error message from generic "out of range" to specific "scalar out of range [1, n-1]"
+**Note:** The validation logic already existed from the PR #148 review - this PR adds the test coverage and improves the error message as requested in the issue.
