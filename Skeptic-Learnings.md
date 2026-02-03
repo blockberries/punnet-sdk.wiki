@@ -274,3 +274,15 @@ The PR cannot be merged until the blocking issues (1-3) are resolved. The secp25
 
 **Errors Encountered/Fixed:**
 ### Fixed (already committed in 94cc2fd)
+
+## Session: 2026-02-03T15:37:05+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **RFC 6979 Comment** — Fixed. The documentation now correctly states that secp256r1 uses random nonces, not RFC 6979 deterministic signing.
+2. **Scalar Validation** — Fixed. `PrivateKeyFromBytes` now properly validates that the scalar d is in the range [1, n-1], with test coverage for both zero and out-of-range values.
+3. **Zeroize Limitations** — Fixed. The documentation now honestly describes Go's `big.Int` limitations and provides guidance for high-security contexts.
