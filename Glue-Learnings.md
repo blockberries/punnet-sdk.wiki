@@ -237,3 +237,13 @@ I've approved PR #137. Both build blockers from my previous review have been res
 
 **Errors Encountered/Fixed:**
 Done! I've fixed the golangci-lint errors revealed by the Go 1.25 upgrade:
+
+## Session: 2026-02-03T15:16:05+02:00
+
+### Task: pr #140
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Dependencies in order** - All required error types (`ErrDuplicateSignature`, `ErrInvalidPublicKey`, `ErrInvalidSignature`) already exist in `types/errors.go`
