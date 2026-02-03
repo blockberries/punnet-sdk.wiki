@@ -427,3 +427,14 @@ Done! I've approved PR #161. The new commits added comprehensive scalar range va
 
 **Errors Encountered/Fixed:**
 7. **Troubleshooting section** for common errors
+
+## Session: 2026-02-03T20:11:48+02:00
+
+### Task: issue #76
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - `Transaction.ToSignDoc()` API change (#58) - now returns `(*SignDoc, error)` instead of `*SignDoc`
+3. **Fixed**: Data race fixes, errcheck handling, golangci-lint fixes
