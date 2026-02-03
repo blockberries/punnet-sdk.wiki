@@ -178,3 +178,13 @@ I've posted my review on PR #140. The implementation looks solid overall - good 
 
 **Errors Encountered/Fixed:**
 1. **Positives**: Fixed 64-byte signatures (good for network bandwidth), compressed pubkeys (33 bytes saves gossip overhead), constant-time comparisons (prevents timing attacks in peer verification)
+
+## Session: 2026-02-03T15:36:15+02:00
+
+### Task: pr_rereview #150
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **Dead code in secp256k1 Verify** - Fixed to use the native dcrd verification path
