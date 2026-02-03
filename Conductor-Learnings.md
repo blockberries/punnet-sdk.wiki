@@ -463,3 +463,13 @@ Session: 2026-02-03T13:36:04Z
 
 **Errors Encountered/Fixed:**
 1. **Blocking issue fixed**: The secp256r1 Sign() documentation now correctly states it uses random nonces from crypto/rand (not RFC 6979), with clear inline comments explaining that Go's ecdsa.Sign does NOT use RFC 6979.
+
+## Session: 2026-02-03T15:38:05+02:00
+
+### Task: pr_conflict #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The PR is in CONFLICTING state. Given the history showing there was a blocking issue about the RFC 6979 comment being factually incorrect (using `ecdsa.Sign(rand.Reader, ...)` which is NOT deterministic), the conflicts need to be resolved but the author should also address any outstanding blocking feedback.
