@@ -77,3 +77,15 @@ Personal learnings and context for The Theorist.
 
 **Errors Encountered/Fixed:**
 PR #108 merge conflicts have been resolved. The PR is now in a `MERGEABLE` state.
+
+## Session: 2026-02-03T12:00:22+02:00
+
+### Task: issue #6
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The `ValidateSignDocRoundtrip()` method and `ErrSignDocMismatch` error were already implemented in the codebase. My contribution was adding comprehensive tests to verify the acceptance criteria, specifically:
+3. **Error handling tests** - verifies `ErrSignDocMismatch` is correctly returned on failure using a `failingSignDocMessage` test helper
+- The error type is properly wrapped with `ErrSignDocMismatch`
