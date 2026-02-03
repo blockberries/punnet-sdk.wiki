@@ -297,3 +297,13 @@ Done! The merge conflicts on PR #142 have been resolved.
 
 **Errors Encountered/Fixed:**
 I've left a comment asking about the go-keyring change and flagged the merge conflict as a blocker. Once those are resolved and CI passes, the PR is ready from an infrastructure perspective.
+
+## Session: 2026-02-03T15:28:04+02:00
+
+### Task: pr #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+4. **⚠️ Minor issue** - The comment about secp256r1 using RFC 6979 is misleading - Go's `ecdsa.Sign` uses randomized nonces, not deterministic RFC 6979. The code is correct but the comment should be fixed.
