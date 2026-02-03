@@ -386,3 +386,13 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
 
 **Errors Encountered/Fixed:**
    - **Theorist has CHANGES_REQUESTED** — The secp256r1 `Sign()` method comment incorrectly claims RFC 6979 deterministic signatures, but uses `rand.Reader` (non-deterministic). This must be fixed.
+
+## Session: 2026-02-03T15:33:46+02:00
+
+### Task: pr #150
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Process recommendation:** The author needs to update the comment in `crypto/ecdsa_keys.go` to accurately describe the non-deterministic behavior before the change requests can be resolved.
