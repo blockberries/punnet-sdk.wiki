@@ -97,3 +97,13 @@ Fixed `tests/integration/signing_verification_test.go`:
 
 **Errors Encountered/Fixed:**
 5. **Minor Nit**: `FileKeyStore.Close()` doesn't add a `closed` flag like the keyring does, so subsequent operations fail with decryption errors rather than a clear "closed" error. Not blocking - just noted for potential future improvement.
+
+## Session: 2026-02-03T11:35:51+02:00
+
+### Task: pr #108
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The PR is solid from an infrastructure perspective, just needs the merge conflict resolved.
