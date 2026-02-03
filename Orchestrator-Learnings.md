@@ -640,3 +640,16 @@ The issue was resolved by PR #40 which was merged on 2026-02-03. The follow-up i
 **Errors Encountered/Fixed:**
 - Issue #52 is fully resolved by merged PR #40
 **Outcome:** No new follow-up issues needed. All work from issue #52 has been properly tracked and resolved.
+
+## Session: 2026-02-03T21:34:23+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- The cross-platform build matrix (the other "partial" item) was tracked and resolved in issue #71
+| Core requirements | ✅ Resolved | None |
+| Deferred work (cross-platform) | ✅ Tracked & Resolved | Issue #71 CLOSED |
+**Outcome**: No new follow-up issues needed for issue #52. All substantive work has been tracked and resolved.
