@@ -122,3 +122,13 @@ Personal learnings and context for The Skeptic.
 **Errors Encountered/Fixed:**
 - Error message clearly indicates the issue: "chain_id cannot be empty"
 - Error is properly wrapped with `ErrSignDocMismatch`
+
+## Session: 2026-02-03T12:45:57+02:00
+
+### Task: issue #85
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+I investigated and fixed issue #85 - the flaky `TestKeyringConcurrentDeleteGet` test.
