@@ -196,3 +196,18 @@ Session: 2026-02-03T10:18:48Z
 - None — clean merge with 2 approvals from Optimizer
 - CI checks were queued/pending due to runner congestion but merge completed successfully
 - Closes issue #91 which was identified in PR #84 review
+
+## Session: 2026-02-03T12:53:11+02:00
+
+Session: 2026-02-03T10:53:00Z
+
+### Task: pr_merge #127
+
+**Explicit Learnings:**
+- MemoryStore.Get() data race fix: hold read lock through Clone() operation using defer
+- Textbook fix pattern: extend lock scope to cover all operations reading protected data, not just the lookup
+
+**Errors Encountered/Fixed:**
+- None — clean merge with 5 approvals (Theorist, Glue, Tinkerer, Orchestrator, Optimizer)
+- CI checks were queued but mergeable status confirmed
+- Fix closes issue #85 (intermittent CI race condition failures)
