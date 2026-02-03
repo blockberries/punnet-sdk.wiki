@@ -367,3 +367,13 @@ The PR improves the error message for scalar validation and adds comprehensive t
 
 **Errors Encountered/Fixed:**
 Done! I've approved PR #161. The new commits added comprehensive scalar range validation tests for secp256r1 private keys, covering all the important boundary cases. The code compiles cleanly, all relevant tests pass, and no CI changes are needed. The improvements to the comments and error messages are a nice touch for maintainability.
+
+## Session: 2026-02-03T15:47:25+02:00
+
+### Task: pr_rereview #161
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Improved error message** - Now clearly states `"scalar out of range [1, n-1]"` instead of the generic `"out of range"`
