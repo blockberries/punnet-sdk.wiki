@@ -174,3 +174,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **Correct error space enumeration** - Each test validates exactly the set of valid outcomes given the mutex-based locking strategy
+
+## Session: 2026-02-03T13:42:23+02:00
+
+### Task: issue #16
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **types/errors.go** - Added three new error types:
