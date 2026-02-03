@@ -172,3 +172,25 @@ I investigated and fixed issue #85 - the flaky `TestKeyringConcurrentDeleteGet` 
 
 **Errors Encountered/Fixed:**
 1. **Fixed data race between Sign() and Close()** (`crypto/keyring.go:383-424`)
+
+## Session: 2026-02-03T13:46:00+02:00
+
+Session: 2026-02-03T13:46:00+02:00
+
+### Task: security review issue #14 (PR #134) and PR #135
+
+**Explicit Learnings:**
+- `zalando/go-keyring` uses CLI tools (`/usr/bin/security` on macOS) rather than direct framework access
+- Cannot set fine-grained `kSecAttrAccessible` attributes via go-keyring
+- For hardware-bound keys (Secure Enclave), would need `keybase/go-keychain` instead
+- Index atomicity gaps are inherent to keychain APIs (no transactions)
+
+**Security Patterns Reviewed:**
+- OS keychain delegation is good practice - avoids reimplementing crypto
+- Allowlist pattern for version validation (SupportedSignDocVersions)
+- Replay protection: chain ID binding at signature time + nonce validation at runtime
+- Validation layering: mempool (relaxed nonce) → block (strict nonce + signature)
+
+**Errors Encountered/Fixed:**
+- None - both PRs approved after thorough review
+
