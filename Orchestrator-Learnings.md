@@ -607,3 +607,13 @@ All follow-up issues from PR #148 are **CLOSED**. The PR has been merged and all
 - `TestKeychainStore_Concurrent*` flaky tests mentioned in PRs #167 and #169 — Reviewers mentioned "we have an existing tracking issue" but no such issue was found. However, since:
   - This may have been resolved as part of other concurrent testing improvements
 1. **No new follow-up issues needed** — All substantive work mentioned in reviews has been tracked and resolved
+
+## Session: 2026-02-03T21:00:08+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The issue was resolved by PR #40 which was merged on 2026-02-03. The follow-up issue #71 for cross-platform build matrix was created during a previous oversight review and has since been closed.
