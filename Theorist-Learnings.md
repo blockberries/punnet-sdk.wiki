@@ -337,3 +337,13 @@ The implementation is mathematically sound, but the documentation accuracy issue
 
 **Errors Encountered/Fixed:**
 This assertion is critical to prove interoperability with other RFC 6979 implementations and catch any subtle implementation errors that might produce deterministic-but-incorrect signatures.
+
+## Session: 2026-02-03T18:48:30+02:00
+
+### Task: pr #166
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **RFC 6979 Invariant Verification**: The test correctly validates the determinism property — for a fixed key and message, `Sign()` must produce identical signatures.
