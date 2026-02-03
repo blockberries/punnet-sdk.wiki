@@ -374,3 +374,19 @@ The Tinkerer's review raised the right questions - I provided architectural deci
 
 **Errors Encountered/Fixed:**
 - **BLOCKING**: The RFC 6979 comment is still factually incorrect. Both the docstring and inline comment claim deterministic signing, but `ecdsa.Sign(rand.Reader, ...)` uses random nonces. This needs to be fixed before merge.
+
+## Session: 2026-02-03T15:33:16+02:00
+
+## Session: 2026-02-03T13:33:16Z
+
+### Task: pr_review #150
+
+**Explicit Learnings:**
+- Go's crypto/ecdsa.Sign(rand.Reader, ...) is NOT RFC 6979 compliant when rand.Reader is passed, even in Go 1.20+
+- For true deterministic ECDSA, must use a deterministic reader (e.g., zeroReader providing zeros)
+- big.Int.SetInt64(0) doesn't securely clear memory - original bytes may remain
+- decred/secp256k1 library provides proper Zero() method for secure zeroization
+
+**Errors Encountered/Fixed:**
+- BLOCKING: secp256r1 Sign() documentation claims RFC 6979 deterministic signatures but implementation uses rand.Reader (non-deterministic)
+- Test coverage gap: secp256r1 key-from-bytes test doesn't verify signature determinism (unlike secp256k1 test)
