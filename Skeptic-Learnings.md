@@ -308,3 +308,14 @@ The PR cannot be merged until the blocking issues (1-3) are resolved. The secp25
 **Errors Encountered/Fixed:**
    - Improved error message from generic "out of range" to specific "scalar out of range [1, n-1]"
 **Note:** The validation logic already existed from the PR #148 review - this PR adds the test coverage and improves the error message as requested in the issue.
+
+## Session: 2026-02-03T15:46:01+02:00
+
+### Task: pr_resolve_conflict #161
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Merge conflicts resolved. PR #161 is now `MERGEABLE`.
+- My branch had `"strings"` (for scalar validation error message checks)
