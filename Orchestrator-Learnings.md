@@ -932,3 +932,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
 **Status:** CLOSED (resolved by merged PR #40)
 - Core requirements (race detection, benchmark regression) resolved in PR #40
 **Outcome:** No new issues needed. All deferred work already tracked and resolved.
+
+## Session: 2026-02-04T01:37:28+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #52 | Issue | CLOSED | Cross-platform CI already tracked in Issue #71 (CLOSED), resolved by PR #40 |
+- **Already tracked:** Issue #179 (CLOSED) — resolved by subsequent PR
+- **Already tracked:** Issue #178 (CLOSED) — resolved by PR #180
+- Resolved by merged PR #40
+- **Already tracked:** Issue #71 (CLOSED) — resolved by PR #81
