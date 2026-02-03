@@ -534,3 +534,17 @@ PR #148 is fully resolved with all follow-up issues already closed. Let me provi
 **Errors Encountered/Fixed:**
 All follow-up issues identified during the extensive review have been **CLOSED** as resolved:
 All change requests were resolved before merge, with 5 approvals from all reviewers.
+
+## Session: 2026-02-03T19:37:55+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+All follow-up issues from PR #148 have been tracked and resolved. Let me provide a summary of my oversight review:
+1. **Resolved directly in PR #148** before merge:
+   - RFC 6979 misleading comment → **FIXED** (correctly documents random nonces for secp256r1)
+   - Scalar validation [1, n-1] → **FIXED** (added validation with tests)
+   - Zeroize limitation documentation → **FIXED** (documents big.Int constraint)
