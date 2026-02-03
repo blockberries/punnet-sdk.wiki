@@ -314,3 +314,15 @@ I approved the PR with two non-blocking observations for future consideration: d
 
 **Errors Encountered/Fixed:**
 - Proper error handling following established project patterns
+
+## Session: 2026-02-03T15:11:58+02:00
+
+### Task: pr #139
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Error Handling**: Follows project conventions (`checkClosed()` first, proper `ErrKeyStoreIO` wrapping)
+2. Orphan detection is intentionally lenient with keychain errors — documented as design choice
+The tests cover empty stores, healthy stores, stale entries, orphans, combined scenarios, closed store errors, and invalid probe key filtering — all following the established project patterns.
