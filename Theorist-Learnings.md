@@ -184,3 +184,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 1. **types/errors.go** - Added three new error types:
+
+## Session: 2026-02-03T13:44:13+02:00
+
+### Task: issue #16
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Error types defined | ✅ `ErrChainIDMismatch`, `ErrSequenceMismatch`, `ErrUnsupportedVersion` |
