@@ -148,3 +148,13 @@ I've posted my review on PR #140. The implementation looks solid overall - good 
 
 **Errors Encountered/Fixed:**
 3. **Minor test cleanup** - Some test helper indirection that could be simplified, and the benchmark doesn't check errors.
+
+## Session: 2026-02-03T15:30:19+02:00
+
+### Task: pr #149
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Correct error handling that doesn't leak information
