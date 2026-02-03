@@ -47,3 +47,13 @@ Done. Merge conflicts resolved on PR #63.
 
 **Errors Encountered/Fixed:**
 - Error handling tests with a custom `failingSignDocMessage` helper
+
+## Session: 2026-02-03T12:14:44+02:00
+
+### Task: pr #119
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Review posted. PR #119 approved with detailed performance analysis. The concurrent tests are well-designed - proper error channel sizing, correct atomic coordination for deleters, and appropriate handling of race-acceptable errors like `ErrKeyStoreNotFound`. The underlying `sync.RWMutex` implementation in `FileKeyStore` ensures the tests will genuinely stress lock contention. The 76s runtime for mixed operations is expected given PBKDF2's 100k iterations.
