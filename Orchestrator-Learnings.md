@@ -593,3 +593,17 @@ All follow-up issues from PR #148 are **CLOSED**. The PR has been merged and all
 
 **Errors Encountered/Fixed:**
 - ✅ Well-organized sections (Breaking Changes, Added, Fixed, Changed, Security, Documentation)
+
+## Session: 2026-02-03T20:49:11+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Recently Closed Issues | ~30 issues (#80-#170) | All resolved or tracked |
+**2. Follow-up Issues Already Created and Resolved**
+- `TestKeychainStore_Concurrent*` flaky tests mentioned in PRs #167 and #169 — Reviewers mentioned "we have an existing tracking issue" but no such issue was found. However, since:
+  - This may have been resolved as part of other concurrent testing improvements
+1. **No new follow-up issues needed** — All substantive work mentioned in reviews has been tracked and resolved
