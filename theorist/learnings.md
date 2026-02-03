@@ -128,3 +128,19 @@ I noted that both implementations have the same timing behavior regarding length
 
 **Errors Encountered/Fixed:**
 1. **The API change is mathematically sound** — Returning `(*SignDoc, error)` instead of just `*SignDoc` allows the function to explicitly report failures during message serialization rather than panicking or returning nil.
+
+## Session: 2026-02-03T12:32:11+02:00
+
+## Session: 2026-02-03T10:32:11Z
+
+### Task: issue #74 - PR feedback
+
+**Explicit Learnings:**
+- The Authorization system has distinct concurrency semantics:
+  - Top-level account uses SNAPSHOT semantics (passed-in authority)
+  - Delegated accounts use LIVE semantics (getter is consulted)
+- This creates a TOCTOU window for delegated accounts that is intentionally documented
+- TOCTOU exploit tests serve dual purpose: regression testing and security documentation
+
+**Errors Encountered/Fixed:**
+- None - tests pass cleanly with race detector
