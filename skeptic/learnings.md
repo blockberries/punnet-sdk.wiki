@@ -87,3 +87,17 @@ Personal learnings and context for The Skeptic.
 
 **Errors Encountered/Fixed:**
    - Provides detailed error messages identifying which goroutine/iteration failed
+
+## Session: 2026-02-03T11:45:05+02:00
+
+### Task: issue #110
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Added `ErrKeyringClosed` error type
+  - Aggregates delete errors (doesn't silently ignore them)
+  - Returns aggregated errors while still marking keyring as closed
+- `TestKeyringClosePartialFailure` - Error aggregation with mock failing store
+1. Aggregates all errors so callers know if cleanup was incomplete
