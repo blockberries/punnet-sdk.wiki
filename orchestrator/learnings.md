@@ -199,3 +199,17 @@ Posted oversight summary comment on PR #63. PR ready to merge once CI passes.
 1. **Already tracked and resolved:**
    - #110 (error aggregation) — CLOSED
 PR #63 is ready to merge once CI passes. Issue #88 was already closed as resolved by PR #63.
+
+## Session: 2026-02-03T13:20:46+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+  - Sign()/Close() race condition - FIXED
+  - Closed state enforcement in all operations - FIXED
+  - Error aggregation in Close() - FIXED  
+  - MemoryStore.Get() TOCTOU race - FIXED
+- Resolved by PR #63
