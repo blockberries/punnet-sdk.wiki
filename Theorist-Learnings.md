@@ -284,3 +284,13 @@ I've reviewed PR #145 and requested changes. The CHANGELOG entry is factually ac
 
 **Errors Encountered/Fixed:**
 The implementation is mathematically sound, but the documentation accuracy issue with RFC 6979 should be fixed before merge.
+
+## Session: 2026-02-03T15:28:25+02:00
+
+### Task: pr #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Incorrect RFC 6979 claim** - The secp256r1 `Sign()` comment claims RFC 6979 deterministic k, but the implementation uses `rand.Reader` (random nonces). This is factually incorrect and must be fixed.
