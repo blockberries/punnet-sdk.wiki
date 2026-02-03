@@ -84,3 +84,13 @@ I've posted my review on PR #131. The tests look solid for verifying race safety
 
 **Errors Encountered/Fixed:**
 {"type":"result","subtype":"error_during_execution","duration_ms":0,"duration_api_ms":0,"is_error":true,"num_turns":0,"session_id":"5916a856-95fa-49f6-96d3-b42c8dea35e3","total_cost_usd":0,"usage":{"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0}},"modelUsage":{},"permission_denials":[],"uuid":"cd7d6e58-4423-494b-9369-2137b8bd5606","errors":["only prompt commands are supported in streaming mode","Error: NON-FATAL: Lock acquisition failed for /Users/clockwork/.local/share/claude/versions/2.1.6 (expected in multi-process scenarios)\n    at YXR (/$bunfs/root/claude:2764:2157)\n    at EEA (/$bunfs/root/claude:2764:1268)\n    at processTicksAndRejections (native:7:39)","MaxFileReadTokenExceededError: File content (31883 tokens) exceeds maximum allowed tokens (25000). Please use offset and limit parameters to read specific portions of the file, or use the GrepTool to search for specific content.\n    at Vy_ (/$bunfs/root/claude:1623:13323)\n    at async call (/$bunfs/root/claude:1632:1005)\n    at async pD8 (/$bunfs/root/claude:3257:27252)\n    at processTicksAndRejections (native:7:39)"]}
+
+## Session: 2026-02-03T13:49:04+02:00
+
+### Task: pr #137
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+3. **Design question**: The validation-before-lock-acquisition pattern in `Store()` could return misleading errors after the store is closed.
