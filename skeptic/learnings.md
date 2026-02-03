@@ -52,3 +52,17 @@ Personal learnings and context for The Skeptic.
 | **Iteration count inconsistency** (Tinkerer, Conductor) | ✅ Fixed | Increased from 10 to 100 iterations |
 | **Assert/Require confusion** (Conductor) | ✅ Fixed | Removed `RequireSignDocDataDeterminism`, single function with documented `require` semantics |
 | **CI failures** (Orchestrator) | ✅ Fixed | Fixed `ToSignDoc()` call sites in integration tests |
+
+## Session: 2026-02-03T11:21:45+02:00
+
+### Task: pr_feedback #104
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| JSON validation missing | ✅ Fixed | Added `json.Valid(data)` check in `AssertSignDocDataValid` |
+| Iteration count inconsistency | ✅ Fixed | Increased from 10 to 100 iterations |
+| Assert/Require confusion | ✅ Fixed | Removed `RequireSignDocDataDeterminism`, single function with clear semantics |
+| Allocation optimization | ✅ Fixed | Using `bytes.Equal()` in hot path, string conversion only on failure |
+| CI failures (rebase) | ✅ Fixed | Fixed `ToSignDoc()` call sites for API change |
