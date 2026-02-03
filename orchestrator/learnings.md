@@ -71,3 +71,13 @@ I have approved PR #62. The author successfully addressed all the compilation er
 **Errors Encountered/Fixed:**
 1. **CI fix applied** — The `ToSignDoc()` call sites in `tests/integration/signing_verification_test.go` now correctly handle the error return value from the API change
 2. **Conductor's requested changes resolved:**
+
+## Session: 2026-02-03T11:37:44+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| [#110](https://github.com/blockberries/punnet-sdk/issues/110) | Aggregate Close() errors instead of silently ignoring delete failures | P3-low | PR #63 (Theorist, Tinkerer) | security, crypto |
