@@ -957,3 +957,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
 **Errors Encountered/Fixed:**
 - Resolved by merged PR #40
 **No new follow-up issues needed.** All substantive deferred work and reviewer feedback from these items has been properly tracked in existing issues, which are now all CLOSED as resolved.
+
+## Session: 2026-02-04T01:59:43+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+  1. Tinkerer suggested testing malformed prefix (e.g., `0x05` instead of `0x04`) → Already tracked in Issue #147 (CLOSED, resolved)
+  2. Conductor noted secp256r1 could also support uncompressed format → Already tracked in Issue #179 (CLOSED, resolved)
+  1. Theorist noted documentation inaccuracies (RFC 6979 claims for secp256r1, incorrect expected numbers) → Already tracked in Issue #178 (CLOSED, resolved by PR #180)
+- **Resolution**: Resolved by merged PR #40
+  1. Cross-platform build matrix → Already tracked in Issue #71 (CLOSED, resolved by PR #81)
