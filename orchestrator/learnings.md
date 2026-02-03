@@ -27,3 +27,13 @@ There's a minor lint issue (staticcheck code style suggestion) remaining, and I'
 **Errors Encountered/Fixed:**
 The latest merge from `main` introduced **compilation errors** in the test files:
 1. `tx.ToSignDoc()` now returns 2 values (value + error)
+
+## Session: 2026-02-03T11:12:06+02:00
+
+### Task: pr #104
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. Rebase on `main` to fix compilation errors
