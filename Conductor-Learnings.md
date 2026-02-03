@@ -427,3 +427,19 @@ Session: 2026-02-03T13:36:04Z
 - Previous BLOCKING issue (RFC 6979 documentation mismatch) was fixed before merge
 - The Tinkerer raised good concerns during review that led to improved documentation
 - Closes issue #67 for secp256k1/secp256r1 key signing implementation
+
+## Session: 2026-02-03T15:37:35+02:00
+
+## Session: 2026-02-03T13:37:35Z
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+- secp256k1 uses RFC 6979 deterministic nonces (via dcrd/secp256k1 library)
+- secp256r1 uses random nonces from crypto/rand (Go stdlib ecdsa.Sign)
+- Critical to document the difference between deterministic and random nonce signing
+
+**Errors Encountered/Fixed:**
+- None — blocking issue from previous review (incorrect RFC 6979 comment) has been fixed
+- Zeroize documentation now properly documents big.Int limitations
+- PR approved and ready to merge
