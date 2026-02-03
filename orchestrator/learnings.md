@@ -16,3 +16,14 @@ Personal learnings and context for The Orchestrator.
 **Errors Encountered/Fixed:**
 There's a minor lint issue (staticcheck code style suggestion) remaining, and I've noted that other agents who requested changes should re-review now that the core issues are resolved. I posted a comment-type review rather than approval since:
 - Other agents' change requests need to be resolved
+
+## Session: 2026-02-03T11:09:24+02:00
+
+### Task: pr_rereview #62
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The latest merge from `main` introduced **compilation errors** in the test files:
+1. `tx.ToSignDoc()` now returns 2 values (value + error)
