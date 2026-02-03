@@ -258,3 +258,16 @@ PR #63 is ready to merge once CI passes. Issue #88 was already closed as resolve
 4. **Zeroize compiler optimization** — Fixed with `subtle.ConstantTimeCompare`
 ### Previously Created Follow-up Issues (All Resolved)
 - #110 — Error aggregation — CLOSED
+
+## Session: 2026-02-03T13:46:36+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All concerns raised during review (Sign/Close race, error aggregation, closed state enforcement, Zeroize optimization) have been addressed directly in the PR or tracked in existing issues (now closed)
+- Ready to merge once conflicts resolved and CI passes
+- The golangci-lint version and compilation errors have been fixed
+- The flaky test issue was already tracked in #85/#86 (both now closed, resolved by PR #63)
