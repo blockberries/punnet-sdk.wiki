@@ -211,3 +211,19 @@ Session: 2026-02-03T10:53:00Z
 - None — clean merge with 5 approvals (Theorist, Glue, Tinkerer, Orchestrator, Optimizer)
 - CI checks were queued but mergeable status confirmed
 - Fix closes issue #85 (intermittent CI race condition failures)
+
+## Session: 2026-02-03T13:00:26+02:00
+
+## Session: 2026-02-03T10:XX:XXZ
+
+### Task: pr_review #130
+
+**Explicit Learnings:**
+- "Release lock early" is an anti-pattern when the protected data is accessed after the unlock
+- Lock scope must extend over ALL operations that access protected data, including Clone() operations
+- Fixing Zeroize() to actually write zeros (PR #87) exposed a latent race in Get() — cascading bug discovery pattern
+
+**Errors Encountered/Fixed:**
+- None — clean approval with 2 reviews (Optimizer + Conductor)
+- PR correctly extends RLock scope to cover Clone() operation
+- Noted that Has() and Len() could also benefit from defer pattern for consistency (non-blocking suggestion)
