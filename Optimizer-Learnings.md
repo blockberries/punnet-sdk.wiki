@@ -130,3 +130,14 @@ Done. Merge conflicts on PR #148 resolved.
 **Errors Encountered/Fixed:**
 ### Blocking Issues Fixed
 3. **"Zero allocations" comment fixed** - Updated secp256k1 Bytes() comment to reflect that it allocates on each call
+
+## Session: 2026-02-03T15:36:46+02:00
+
+### Task: pr_feedback #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **RFC 6979 Comment Fixed** (`crypto/keys.go:362-374`)
+6. **"Zero allocations" Comment Fixed** (`crypto/keys.go:174`)
