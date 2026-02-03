@@ -356,3 +356,13 @@ I've posted my review on PR #168. The implementation looks solid from a networki
 **Errors Encountered/Fixed:**
 - The code is clean and handles errors well for untrusted input scenarios
 - The fixed JSON structure makes message framing predictable
+
+## Session: 2026-02-03T18:56:42+02:00
+
+### Task: pr #169
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+3. **Fixed 64-byte signatures maintained**: Crucial for predictable message framing in gossip protocols. When batching signatures in block propagation, consistent sizes simplify bandwidth calculations.
