@@ -548,3 +548,15 @@ All follow-up issues from PR #148 have been tracked and resolved. Let me provide
    - RFC 6979 misleading comment → **FIXED** (correctly documents random nonces for secp256r1)
    - Scalar validation [1, n-1] → **FIXED** (added validation with tests)
    - Zeroize limitation documentation → **FIXED** (documents big.Int constraint)
+
+## Session: 2026-02-03T19:49:39+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Deferred work in comments | All tracked — Issues #151-160, #164 created and resolved |
+| Unaddressed reviewer feedback | All resolved before merge |
+1. Fixed directly in PR #148 before merge
