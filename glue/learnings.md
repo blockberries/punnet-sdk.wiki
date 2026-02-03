@@ -87,3 +87,13 @@ Fixed `tests/integration/signing_verification_test.go`:
 
 **Errors Encountered/Fixed:**
 - **Integration test fix**: Correctly updated `signing_verification_test.go` to handle the error return from `ToSignDoc()` (matching the API change from PR #58)
+
+## Session: 2026-02-03T11:25:41+02:00
+
+### Task: pr #63
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+5. **Minor Nit**: `FileKeyStore.Close()` doesn't add a `closed` flag like the keyring does, so subsequent operations fail with decryption errors rather than a clear "closed" error. Not blocking - just noted for potential future improvement.
