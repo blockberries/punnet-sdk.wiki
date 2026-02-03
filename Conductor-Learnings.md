@@ -342,3 +342,14 @@ Session: 2026-02-03T13:12:09Z
 - None — clean merge with 2 approvals (Conductor x2, Glue)
 - CI checks were pending but PR was mergeable with APPROVED review decision
 - Closes issue #136 for KeychainStore index repair functionality
+
+## Session: 2026-02-03T15:18:01+02:00
+
+### Task: pr_merge #142
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **PR**: fix(lint): address golangci-lint errors revealed by Go 1.25 upgrade
+- **Changes**: Removed dead code (`skipCI()`, `copyAccount()`, `isControlChar()`) and fixed errcheck violation in fuzz test
