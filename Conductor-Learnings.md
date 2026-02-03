@@ -364,3 +364,13 @@ Session: 2026-02-03T13:12:09Z
 **Errors Encountered/Fixed:**
 - Clean implementation following project patterns (consistent interface implementation, proper error wrapping)
 The Tinkerer's review raised the right questions - I provided architectural decisions on each concern. Once the misleading comment is fixed, this PR is ready to merge.
+
+## Session: 2026-02-03T15:30:28+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **BLOCKING**: The RFC 6979 comment is still factually incorrect. Both the docstring and inline comment claim deterministic signing, but `ecdsa.Sign(rand.Reader, ...)` uses random nonces. This needs to be fixed before merge.
