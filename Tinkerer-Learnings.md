@@ -261,3 +261,13 @@ CI is still running but the code looks solid. The fixed 64-byte signatures and 3
 
 **Errors Encountered/Fixed:**
 From a networking perspective, the fixed 64-byte signatures and 33-byte compressed pubkeys remain excellent for bandwidth efficiency in gossip protocols. The CI is still queued but the code looks good to merge once tests pass.
+
+## Session: 2026-02-03T15:43:22+02:00
+
+### Task: pr #163
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Fixed 64-byte signature format preserved (good for network framing)
