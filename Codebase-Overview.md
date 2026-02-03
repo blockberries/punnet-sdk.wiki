@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T13:53:24+02:00
+**Last Updated:** 2026-02-03T15:12:22+02:00
 
 ## Directory Structure
 
@@ -129,13 +129,13 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type EncryptedKey struct {`
 - `type KeychainStore struct {`
 - `type keychainKeyData struct {`
+- `type RepairReport struct {`
 - `type Signature struct {`
 - `type BasicSigner struct {`
 - `type Account struct {`
 - `type Authority struct {`
 - `type Authorization struct {`
 - `type Signature struct {`
-- `type Coin struct {`
 
 ## Code Patterns & Conventions
 
