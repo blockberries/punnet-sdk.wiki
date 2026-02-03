@@ -184,3 +184,13 @@ Issue #157 was already resolved by PR #148. The implementation is in place:
 
 **Errors Encountered/Fixed:**
 Done. Merge conflicts on PR #167 resolved.
+
+## Session: 2026-02-03T15:56:44+02:00
+
+### Task: issue #8
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- `MarshalJSON()` / `UnmarshalJSON()` with proper error handling
