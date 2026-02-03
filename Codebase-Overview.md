@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T19:03:20+02:00
+**Last Updated:** 2026-02-03T19:05:30+02:00
 
 ## Directory Structure
 
@@ -22,6 +22,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 ./modules/staking
 ./runtime
 ./schema
+./scripts
 ./store
 ./testdata
 ./testing
@@ -81,6 +82,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/signature_test.go` - package crypto
 - `./crypto/keyring.go` - package crypto
 - `./crypto/rfc6979.go` - package crypto
+- `./crypto/cross_impl_test.go` - package crypto
 - `./crypto/algorithm_test.go` - package crypto
 - `./crypto/caching_keystore_benchmark_test.go` - package crypto
 - `./crypto/memstore.go` - package crypto
@@ -90,7 +92,9 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/keychain_store.go` - package crypto
 - `./crypto/signer.go` - package crypto
 - `./crypto/signature.go` - package crypto
-- `./crypto/ecdsa_keys_test.go` - package crypto
+
+**.py files:**
+- `./scripts/validate_rfc6979.py` 
 
 ## Key Interfaces & Types
 
@@ -144,7 +148,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **Testing:**
 - Tests in dedicated directory
-- Approximately       70 test files found
+- Approximately       71 test files found
 
 **Configuration:**
 - `Makefile` present
@@ -182,5 +186,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 ### For Infrastructure Work (Glue)
 - `./Makefile`
 - `./.golangci.yml`
+- `./scripts/cross_impl_validate.sh`
 - `./.github/workflows`
 - `./.github/workflows/ci.yml`
