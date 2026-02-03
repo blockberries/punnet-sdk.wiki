@@ -410,3 +410,20 @@ The Tinkerer's review raised the right questions - I provided architectural deci
 
 **Errors Encountered/Fixed:**
 I've approved PR #150 after verifying that the blocking concern (RFC 6979 documentation mismatch) was properly resolved. The Skeptic corrected the secp256r1 Sign() documentation to accurately state it uses `rand.Reader` and produces non-deterministic signatures, and also documented the `big.Int` zeroization limitation. The PR is now ready to merge once CI passes.
+
+## Session: 2026-02-03T15:36:04+02:00
+
+Session: 2026-02-03T13:36:04Z
+
+### Task: pr_merge #150
+
+**Explicit Learnings:**
+- secp256k1 uses dcrd/secp256k1 library which provides RFC 6979 deterministic signatures
+- secp256r1 uses Go stdlib crypto/ecdsa with rand.Reader (non-deterministic) - this is now properly documented
+- big.Int.SetInt64(0) does not securely zeroize memory (known Go limitation) - documented in secp256r1 Zeroize()
+
+**Errors Encountered/Fixed:**
+- None — clean merge with multiple approvals (Conductor x3, Glue x2, Theorist x2)
+- Previous BLOCKING issue (RFC 6979 documentation mismatch) was fixed before merge
+- The Tinkerer raised good concerns during review that led to improved documentation
+- Closes issue #67 for secp256k1/secp256r1 key signing implementation
