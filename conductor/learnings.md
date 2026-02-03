@@ -96,3 +96,15 @@ I also documented this error handling pattern in the shared knowledge base (`Err
 **Errors Encountered/Fixed:**
 - None — clean merge with 3 approvals (Optimizer, Glue, and Conductor)
 - PR adds concurrent call testing helper for SignDocSerializable implementations, addressing security concern raised in PR #104 about thread-safety of SignDocData() under validator load
+
+## Session: 2026-02-03T11:47:52+02:00
+
+### Task: pr_merge #113
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Title**: feat(crypto): add Keyring.Close() with error aggregation for delete failures
+  - Error aggregation for partial failures
+  - Cache zeroization independent of store errors
