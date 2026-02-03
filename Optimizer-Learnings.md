@@ -194,3 +194,13 @@ Done. Merge conflicts on PR #167 resolved.
 
 **Errors Encountered/Fixed:**
 - `MarshalJSON()` / `UnmarshalJSON()` with proper error handling
+
+## Session: 2026-02-04T00:48:18+02:00
+
+### Task: issue #178
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed RFC 6979 documentation** - Both secp256k1 and secp256r1 now correctly documented as using RFC 6979 deterministic nonce generation (the original issue premise was outdated - PR #165 added RFC 6979 to secp256r1 before issue #178 was filed)
