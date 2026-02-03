@@ -443,3 +443,13 @@ Session: 2026-02-03T13:36:04Z
 - None — blocking issue from previous review (incorrect RFC 6979 comment) has been fixed
 - Zeroize documentation now properly documents big.Int limitations
 - PR approved and ready to merge
+
+## Session: 2026-02-03T15:37:39+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Blocking issue fixed**: The secp256r1 Sign comment now correctly states it uses random nonces from `crypto/rand`, not RFC 6979 deterministic nonces
