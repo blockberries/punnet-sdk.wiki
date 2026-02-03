@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T15:16:26+02:00
+**Last Updated:** 2026-02-03T15:17:43+02:00
 
 ## Directory Structure
 
@@ -71,11 +71,14 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/keyring_fuzz_test.go` - package crypto
 - `./crypto/keyring_test.go` - package crypto
 - `./crypto/crypto_benchmark_test.go` - package crypto
+- `./crypto/caching_keystore_test.go` - package crypto
 - `./crypto/keys.go` - package crypto
 - `./crypto/keystore_test.go` - package crypto
 - `./crypto/keyring.go` - package crypto
 - `./crypto/algorithm_test.go` - package crypto
+- `./crypto/caching_keystore_benchmark_test.go` - package crypto
 - `./crypto/memstore.go` - package crypto
+- `./crypto/caching_keystore.go` - package crypto
 - `./crypto/keystore.go` - package crypto
 - `./crypto/keychain_store.go` - package crypto
 - `./crypto/signer.go` - package crypto
@@ -88,9 +91,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./types/json_string_escape_fuzz_test.go` - package types
 - `./types/verification_test.go` - package types
 - `./types/multisign.go` - package types
-- `./types/e2e_benchmark_test.go` - package types
-- `./types/adversarial_delegation_test.go` - package types
-- `./types/message.go` - package types
 
 ## Key Interfaces & Types
 
@@ -120,11 +120,15 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type FileKeyStore struct {`
 - `type fileKeyData struct {`
 - `type mockFailingStore struct {`
+- `type countingKeyStore struct {`
+- `type failingKeyStore struct {`
 - `type ed25519PublicKey struct {`
 - `type ed25519PrivateKey struct {`
 - `type mockKeyStore struct {`
 - `type defaultKeyring struct {`
 - `type MemoryStore struct {`
+- `type CachingKeyStore struct {`
+- `type cacheEntry struct {`
 - `type KeyEntry struct {`
 - `type EncryptedKey struct {`
 - `type KeychainStore struct {`
@@ -132,10 +136,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type RepairReport struct {`
 - `type Signature struct {`
 - `type BasicSigner struct {`
-- `type Account struct {`
-- `type Authority struct {`
-- `type Authorization struct {`
-- `type Signature struct {`
 
 ## Code Patterns & Conventions
 
@@ -144,7 +144,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **Testing:**
 - Tests in dedicated directory
-- Approximately       62 test files found
+- Approximately       64 test files found
 
 **Configuration:**
 - `Makefile` present
@@ -161,11 +161,11 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/file_keystore.go`
 - `./crypto/file_keystore_test.go`
 - `./crypto/keychain_store_test.go`
+- `./crypto/caching_keystore_test.go`
 - `./crypto/keystore_test.go`
+- `./crypto/caching_keystore_benchmark_test.go`
 - `./crypto/memstore.go`
-- `./crypto/keystore.go`
-- `./crypto/keychain_store.go`
-- `./store`
+- `./crypto/caching_keystore.go`
 
 ### For Security Work (Skeptic)
 - `./testdata/signing_vectors.json`
