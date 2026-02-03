@@ -68,3 +68,17 @@ I also documented this error handling pattern in the shared knowledge base (`Err
 
 **Errors Encountered/Fixed:**
 - Fixed `tests/integration/signing_verification_test.go` to handle the updated `ToSignDoc()` API
+
+## Session: 2026-02-03T11:32:47+02:00
+
+## Session: 2026-02-03T09:32:47Z
+
+### Task: pr_merge #107
+
+**Explicit Learnings:**
+- Deprecation logging pattern with rate limiting is now established in the codebase (types/deprecation.go)
+- Per-message-type rate limiting prevents log spam while providing visibility into security-relevant fallback usage
+
+**Errors Encountered/Fixed:**
+- None — clean merge with 4 approvals (Glue, Conductor, Orchestrator, plus substantive feedback from Optimizer and Tinkerer)
+- PR adds deprecation logging for signers-only SignDoc fallback, providing observability before eventually making SignDocSerializable required in v1.0
