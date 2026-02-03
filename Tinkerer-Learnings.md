@@ -208,3 +208,15 @@ I've posted my review on PR #140. The implementation looks solid overall - good 
 
 **Errors Encountered/Fixed:**
 1. **RFC 6979 comment** - Fixed! The secp256r1 Sign comment now accurately states it uses random nonces, NOT RFC 6979.
+
+## Session: 2026-02-03T15:38:36+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **RFC 6979 comment** - Fixed. The secp256r1 Sign method now correctly documents that it uses random nonces (non-deterministic), unlike secp256k1's RFC 6979 deterministic signing.
+2. **Dead code in secp256k1 Verify** - Fixed. The unused `ModNScalar` and `FieldVal` variables have been removed.
+3. **secp256r1 Zeroize limitation** - Fixed. The limitation is now documented with a note about `big.Int` behavior and a recommendation for HSM/process isolation in high-security contexts.
