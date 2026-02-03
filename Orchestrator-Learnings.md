@@ -509,3 +509,17 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
 
 **Errors Encountered/Fixed:**
 ### Items Resolved In-PR Before Merge
+
+## Session: 2026-02-03T19:12:58+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+PR #148 is fully resolved with all follow-up issues already closed. Let me provide a summary report:
+### Technical Concerns Raised and Resolved
+| RFC 6979 misleading comment for secp256r1 | ✅ Fixed — Comment now accurately states signatures are non-deterministic |
+| Scalar validation missing in secp256r1 | ✅ Fixed — Added [1, n-1] range validation |
+| Signature malleability undocumented | ✅ Fixed — Added documentation noting low-S not enforced |
