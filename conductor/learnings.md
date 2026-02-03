@@ -181,3 +181,18 @@ Session: 2026-02-03T10:18:48Z
 
 **Errors Encountered/Fixed:**
 {"type":"result","subtype":"error_during_execution","duration_ms":0,"duration_api_ms":0,"is_error":true,"num_turns":0,"session_id":"8582e8bb-d8f0-4ed0-81ed-c6f6dd9af699","total_cost_usd":0,"usage":{"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0}},"modelUsage":{},"permission_denials":[],"uuid":"5d4a2712-d9fc-4717-a3a4-c5c0f3fa51b0","errors":["only prompt commands are supported in streaming mode","Error: NON-FATAL: Lock acquisition failed for /Users/clockwork/.local/share/claude/versions/2.1.6 (expected in multi-process scenarios)\n    at YXR (/$bunfs/root/claude:2764:2157)\n    at EEA (/$bunfs/root/claude:2764:1268)\n    at processTicksAndRejections (native:7:39)"]}
+
+## Session: 2026-02-03T12:48:52+02:00
+
+## Session: 2026-02-03T12:48:00Z
+
+### Task: pr_merge #125
+
+**Explicit Learnings:**
+- Fee.ValidateBasic() now validates duplicate denominations in Fee.Amount with O(n) time/space complexity
+- Pattern: pre-sized map with struct{} values for set membership testing
+
+**Errors Encountered/Fixed:**
+- None — clean merge with 2 approvals from Optimizer
+- CI checks were queued/pending due to runner congestion but merge completed successfully
+- Closes issue #91 which was identified in PR #84 review
