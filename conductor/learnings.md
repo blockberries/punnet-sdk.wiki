@@ -154,3 +154,20 @@ The PR adds comprehensive test coverage for `ValidateSignDocRoundtrip`, covering
 
 **Errors Encountered/Fixed:**
 - Consider making error messages more portable across SDK implementations (not Go-specific)
+
+## Session: 2026-02-03T12:18:48+02:00
+
+Session: 2026-02-03T10:18:48Z
+
+### Task: pr_merge #116
+
+**Explicit Learnings:**
+- Unicode NFC normalization validation is now enforced in SignDoc.ValidateBasic()
+- golang.org/x/text v0.33.0 added as direct dependency for norm.NFC.IsNormalString()
+- github.com/blockberries/cramberry v1.5.6-0 added for deterministic JSON serialization
+
+**Errors Encountered/Fixed:**
+- None — clean merge with full team review coverage
+- PR establishes critical security invariant: all SignDoc string fields (ChainID, Account, Memo, Message Types, Coin Denoms) must be NFC-normalized
+- This is a breaking change — non-NFC input is now rejected rather than silently normalized
+- Performance overhead acceptable (~50ns per field for security benefit)
