@@ -946,3 +946,14 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
 - **Already tracked:** Issue #178 (CLOSED) — resolved by PR #180
 - Resolved by merged PR #40
 - **Already tracked:** Issue #71 (CLOSED) — resolved by PR #81
+
+## Session: 2026-02-04T01:48:25+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Resolved by merged PR #40
+**No new follow-up issues needed.** All substantive deferred work and reviewer feedback from these items has been properly tracked in existing issues, which are now all CLOSED as resolved.
