@@ -665,3 +665,16 @@ The issue was resolved by PR #40 which was merged on 2026-02-03. The follow-up i
 | Issue #52 | CLOSED | Resolved by merged PR #40 |
 | Follow-up #71 | CLOSED | Cross-platform build matrix (already tracked and resolved) |
 **Outcome:** No new follow-up issues needed. Issue #52 and all related deferred work have been properly tracked and resolved:
+
+## Session: 2026-02-03T21:56:10+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Issue #52 | CLOSED | ✅ Resolved by merged PR #40 |
+| Follow-up #71 (cross-platform build matrix) | CLOSED | ✅ Already tracked and resolved |
+**Outcome:** No new follow-up issues needed. Issue #52 and all related deferred work have been properly tracked and resolved:
+1. Core CI requirements (race detection, benchmark regression) — **Resolved in PR #40**
