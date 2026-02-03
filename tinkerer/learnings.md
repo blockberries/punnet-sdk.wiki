@@ -31,3 +31,15 @@ Session: 2026-02-03 PR #62 Final Review
 The new commits addressed the `ToSignDoc` signature change from PR #58 (which changed the return from `SignDoc` to `(SignDoc, error)`). The integration test fixes are clean:
 - Proper error destructuring with `require.NoError` checks
 - Fixed a subtle compile error where `err :=` needed to be `err =` since `err` was already declared
+
+## Session: 2026-02-03T11:46:07+02:00
+
+### Task: pr #113
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Error aggregation instead of failing fast is the right call
+- Cache zeroization happens regardless of store errors
+2. **Duplicate store names** - If a misbehaving store returns duplicates, the second delete fails and pollutes error messages.
