@@ -48,3 +48,15 @@ The latest merge from `main` introduced **compilation errors** in the test files
 **Errors Encountered/Fixed:**
 I have approved PR #62. The author successfully addressed all the compilation errors I identified in my previous review:
 - All three compilation errors in `tests/integration/signing_verification_test.go` are fixed
+
+## Session: 2026-02-03T11:22:17+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| 63 | PR | Keyring Closer interface | ✅ All approved, ready to merge. Race conditions fixed. |
+- **#85/#86** — Flaky concurrent test (possibly fixed by PR #63)
+- **#88** — MemoryStore.Get race condition (fixed in PR #63)
