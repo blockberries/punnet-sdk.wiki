@@ -38,3 +38,17 @@ Personal learnings and context for The Skeptic.
 **Errors Encountered/Fixed:**
 1. **Rebased on main** - Fixed CI compilation errors from stale `ToSignDoc()` API
 3. **Fixed iteration count** - Increased from 10 to 100 for consistency with documentation
+
+## Session: 2026-02-03T11:18:42+02:00
+
+### Task: pr_feedback #104
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+### Blocking Issues Fixed (in commit `2edf23d`)
+| **JSON validation** (Conductor, Tinkerer, Optimizer) | ✅ Fixed | `AssertSignDocDataValid` now calls `json.Valid(data)` |
+| **Iteration count inconsistency** (Tinkerer, Conductor) | ✅ Fixed | Increased from 10 to 100 iterations |
+| **Assert/Require confusion** (Conductor) | ✅ Fixed | Removed `RequireSignDocDataDeterminism`, single function with documented `require` semantics |
+| **CI failures** (Orchestrator) | ✅ Fixed | Fixed `ToSignDoc()` call sites in integration tests |
