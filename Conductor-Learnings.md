@@ -294,3 +294,13 @@ I approved the PR with two non-blocking observations for future consideration: d
 **Errors Encountered/Fixed:**
 2. **Concurrency Model**: Uses `sync.RWMutex` consistent with `FileKeyStore`. Lock scoping is correct and addresses the race condition pattern we fixed in PR #127 (holding locks through deep copy operations)
 4. **Testing**: Comprehensive coverage including concurrent access patterns following the `WaitGroup + buffered error channel` pattern
+
+## Session: 2026-02-03T13:52:37+02:00
+
+### Task: pr_rereview #137
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. **Fixed negative capacity handling** - prevents panic if untrusted input is passed to `NewMemoryKeyStoreWithCapacity()`
