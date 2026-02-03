@@ -420,3 +420,13 @@ Review posted. The PR #148 has new commits that only addressed the merge conflic
 | Scalar validation missing | ✅ Fixed with test |
 | Signature malleability undocumented | ✅ Fixed |
 | Zeroize limitation undocumented | ✅ Fixed |
+
+## Session: 2026-02-03T15:45:42+02:00
+
+### Task: pr #161
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+2. There are merge conflicts that must be resolved
