@@ -149,3 +149,20 @@ No CI changes needed - these tests will run in our existing pipeline. I noticed 
 
 **Errors Encountered/Fixed:**
 - **Good test hygiene** - error handling, determinism check, descriptive failure messages
+
+## Session: 2026-02-03T12:48:57+02:00
+
+## Session: 2026-02-03T12:48:57+02:00
+
+### Task: pr_review #127
+
+**PR Summary:** Fix data race in MemoryStore.Get() during concurrent delete
+
+**Key Observations:**
+- Classic race condition: releasing read lock before Clone() completed allowed Delete's Zeroize() to race with Clone's copy operation
+- Fix uses defer pattern to hold RLock through entire operation
+- Minimal change (5 lines), no cross-platform concerns
+- Good comment explaining why lock must be held during Clone()
+
+**Errors Encountered/Fixed:**
+None - clean review and approval
