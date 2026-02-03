@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-03T13:50:48+02:00
+**Last Updated:** 2026-02-03T13:53:24+02:00
 
 ## Directory Structure
 
@@ -62,6 +62,8 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **.go files:**
 - `./crypto/keyring_race_test.go` - package crypto
+- `./crypto/memory_keystore.go` - package crypto
+- `./crypto/memory_keystore_test.go` - package crypto
 - `./crypto/file_keystore.go` - package crypto
 - `./crypto/file_keystore_test.go` - package crypto
 - `./crypto/keychain_store_test.go` - package crypto
@@ -89,8 +91,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./types/adversarial_delegation_test.go` - package types
 - `./types/message.go` - package types
 - `./types/deprecation_test.go` - package types
-- `./types/signdoc_fuzz_test.go` - package types
-- `./types/signdoc_determinism_test.go` - package types
 
 ## Key Interfaces & Types
 
@@ -116,6 +116,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type Iterator[T any] interface {`
 
 **Key Structs:**
+- `type MemoryKeyStore struct {`
 - `type FileKeyStore struct {`
 - `type fileKeyData struct {`
 - `type mockFailingStore struct {`
@@ -135,7 +136,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `type Authorization struct {`
 - `type Signature struct {`
 - `type Coin struct {`
-- `type Coins struct {`
 
 ## Code Patterns & Conventions
 
@@ -144,7 +144,7 @@ Agents should reference this instead of re-exploring the codebase for every task
 
 **Testing:**
 - Tests in dedicated directory
-- Approximately       60 test files found
+- Approximately       61 test files found
 
 **Configuration:**
 - `Makefile` present
@@ -156,6 +156,8 @@ Agents should reference this instead of re-exploring the codebase for every task
 ### For Networking Work (Tinkerer)
 
 ### For Storage Work (Optimizer)
+- `./crypto/memory_keystore.go`
+- `./crypto/memory_keystore_test.go`
 - `./crypto/file_keystore.go`
 - `./crypto/file_keystore_test.go`
 - `./crypto/keychain_store_test.go`
@@ -164,8 +166,6 @@ Agents should reference this instead of re-exploring the codebase for every task
 - `./crypto/keystore.go`
 - `./crypto/keychain_store.go`
 - `./store`
-- `./store/typed_stores_test.go`
-- `./store/cache_test.go`
 
 ### For Security Work (Skeptic)
 - `./testdata/signing_vectors.json`
