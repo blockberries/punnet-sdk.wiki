@@ -271,3 +271,13 @@ PR #63 is ready to merge once CI passes. Issue #88 was already closed as resolve
 - Ready to merge once conflicts resolved and CI passes
 - The golangci-lint version and compilation errors have been fixed
 - The flaky test issue was already tracked in #85/#86 (both now closed, resolved by PR #63)
+
+## Session: 2026-02-03T13:51:32+02:00
+
+### Task: pr_rereview #137
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Negative capacity handling | ✅ Fixed (treats negative as zero) |
