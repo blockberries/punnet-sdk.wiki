@@ -89,3 +89,22 @@ PR #108 merge conflicts have been resolved. The PR is now in a `MERGEABLE` state
 The `ValidateSignDocRoundtrip()` method and `ErrSignDocMismatch` error were already implemented in the codebase. My contribution was adding comprehensive tests to verify the acceptance criteria, specifically:
 3. **Error handling tests** - verifies `ErrSignDocMismatch` is correctly returned on failure using a `failingSignDocMessage` test helper
 - The error type is properly wrapped with `ErrSignDocMismatch`
+
+## Session: 2026-02-03T12:08:35+02:00
+
+## Session: 2026-02-03T10:08:35Z
+
+### Task: issue #112
+
+**Explicit Learnings:**
+- Unicode NFC normalization is critical for cross-implementation signature consistency
+- The validate-and-reject approach (Option 2) is mathematically preferable to silent normalization because:
+  1. Signing should never modify content being signed
+  2. Fail-fast catches issues during development
+  3. Deterministic: signing function remains pure
+- `golang.org/x/text/unicode/norm` is the standard Go library for Unicode normalization
+- `msg.Data` (json.RawMessage) should be excluded from SignDoc-level NFC validation - it's opaque bytes and message-specific validators handle their own validation
+- Performance overhead of ~50ns per field for NFC validation is acceptable for security features (signature verification is ~100μs)
+
+**Errors Encountered/Fixed:**
+- PR #116 already existed - checked existing work before duplicating effort
