@@ -573,3 +573,13 @@ All follow-up issues from PR #148 are **CLOSED**. The PR has been merged and all
 **Status:** ✅ **MERGED** — All concerns resolved
 **All follow-up issues have been tracked and resolved:**
 **No new follow-up issues needed.** PR #148 was comprehensively reviewed and all deferred work was properly tracked in issues that are now resolved.
+
+## Session: 2026-02-03T20:05:18+02:00
+
+### Task: pr #174
+
+**Explicit Learnings:**
+- One process note: The issue originally described dual-format support (binary + JSON), but the implementation only supports JSON v1. The documentation correctly documents the actual implementation, which is the right approach.
+
+**Errors Encountered/Fixed:**
+
