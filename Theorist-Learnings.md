@@ -358,3 +358,13 @@ This assertion is critical to prove interoperability with other RFC 6979 impleme
 **Errors Encountered/Fixed:**
 1. **Correct invariants** — The function properly chains `GetSignBytes()` → `Sign()` and propagates errors correctly
 3. **Comprehensive tests** — Coverage includes all three algorithms, error paths, determinism verification, thread safety, and JSON serialization
+
+## Session: 2026-02-03T19:11:28+02:00
+
+### Task: pr #172
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The benchmark code itself is correct — this is purely a documentation accuracy issue that should be fixed before merge.
