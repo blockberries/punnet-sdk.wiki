@@ -241,3 +241,13 @@ The PR has a merge conflict (shows as "dirty" state) that needs to be resolved, 
 
 **Errors Encountered/Fixed:**
 2. **Merge conflicts resolved** - The PR is now in MERGEABLE state
+
+## Session: 2026-02-03T15:41:08+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+CI is still running but the code looks solid. The fixed 64-byte signatures and 33-byte compressed pubkeys continue to be great for network bandwidth efficiency.
