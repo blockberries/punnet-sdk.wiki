@@ -213,3 +213,14 @@ PR #63 is ready to merge once CI passes. Issue #88 was already closed as resolve
   - Error aggregation in Close() - FIXED  
   - MemoryStore.Get() TOCTOU race - FIXED
 - Resolved by PR #63
+
+## Session: 2026-02-03T13:32:47+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Issue #88** (MemoryStore.Get race condition) — CLOSED, resolved by PR #63
+- PR #63 is ready to merge once conflicts are resolved and CI passes
