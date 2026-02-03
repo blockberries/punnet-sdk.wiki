@@ -227,3 +227,13 @@ I've approved PR #137. Both build blockers from my previous review have been res
 
 **Errors Encountered/Fixed:**
 1. **`ErrKeyStoreClosed` error** — Now defined in `crypto/errors.go`
+
+## Session: 2026-02-03T15:13:30+02:00
+
+### Task: issue #79
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Done! I've fixed the golangci-lint errors revealed by the Go 1.25 upgrade:
