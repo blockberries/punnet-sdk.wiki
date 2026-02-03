@@ -214,3 +214,13 @@ Issue #91 has been resolved.
 
 **Errors Encountered/Fixed:**
 2. **Silent error handling** — Orphan probe errors are silently ignored, potentially masking keychain issues  
+
+## Session: 2026-02-03T15:12:02+02:00
+
+### Task: pr #139
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - Lenient error handling during orphan probing (appropriate for repair, suggested logging for observability)
