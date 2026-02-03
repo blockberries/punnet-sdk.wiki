@@ -1,7 +1,3 @@
-# Codebase-Overview
-
-## Overview
-
 # Codebase Overview
 
 This document provides a cached overview of the codebase structure, patterns, and conventions.

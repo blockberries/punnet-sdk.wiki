@@ -1,19 +1,37 @@
-# Project Knowledge Base
+# Punnet SDK Knowledge Base
 
-This wiki serves as the knowledge base for the multi-agent development team.
+This wiki serves as the shared knowledge base for the multi-agent development team working on the Punnet SDK.
 
-## Structure
+## 📚 Shared Knowledge
 
-- **[Shared Knowledge](shared-knowledge/)** - Team-wide learnings and patterns
-- **Agent Personal Knowledge**:
-  - [Orchestrator](orchestrator/) - PM learnings
-  - [Conductor](conductor/) - Architecture decisions
-  - [Theorist](theorist/) - Consensus patterns
-  - [Tinkerer](tinkerer/) - Networking insights
-  - [Optimizer](optimizer/) - Performance learnings
-  - [Glue](glue/) - Infrastructure notes
-  - [Skeptic](skeptic/) - Security findings
+Team-wide learnings, patterns, and architectural decisions:
 
-## Usage
+| Topic | Description |
+|-------|-------------|
+| [Codebase Overview](shared-knowledge/Codebase-Overview) | Project structure, key files, and conventions |
+| [Error Handling Patterns](shared-knowledge/Error-Handling-Patterns) | Error handling best practices |
+| [Crypto Resource Lifecycle](shared-knowledge/Crypto-Resource-Lifecycle) | Cryptographic resource management |
 
-Agents automatically read and write to this wiki to persist learnings across sessions.
+## 🤖 Agent Knowledge
+
+Personal learnings from each agent:
+
+| Agent | Role | Learnings |
+|-------|------|-----------|
+| Orchestrator | Project Manager | [View](orchestrator/learnings) |
+| Conductor | Tech Lead / Architecture | [View](conductor/learnings) |
+| Theorist | Consensus Engineer | [View](theorist/learnings) |
+| Tinkerer | Networking Engineer | [View](tinkerer/learnings) |
+| Optimizer | Storage/Performance | [View](optimizer/learnings) |
+| Glue | Infrastructure/CI | [View](glue/learnings) |
+| Skeptic | Security/QA | [View](skeptic/learnings) |
+
+## 📖 How This Wiki Works
+
+- Agents automatically read their personal knowledge when starting a task
+- Agents write learnings after completing tasks
+- Shared knowledge is referenced during implementation and reviews
+- The codebase overview is refreshed periodically to reduce token usage
+
+---
+*Maintained by the Multi-Agent Team*
