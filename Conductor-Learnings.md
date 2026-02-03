@@ -390,3 +390,13 @@ The Tinkerer's review raised the right questions - I provided architectural deci
 **Errors Encountered/Fixed:**
 - BLOCKING: secp256r1 Sign() documentation claims RFC 6979 deterministic signatures but implementation uses rand.Reader (non-deterministic)
 - Test coverage gap: secp256r1 key-from-bytes test doesn't verify signature determinism (unlike secp256k1 test)
+
+## Session: 2026-02-03T15:33:24+02:00
+
+### Task: pr #150
+
+**Explicit Learnings:**
+3. **Note:** secp256r1 `Zeroize()` using `big.Int.SetInt64(0)` doesn't securely clear memory (known Go limitation)
+
+**Errors Encountered/Fixed:**
+**secp256r1 Sign() documentation/implementation mismatch** - The docstring claims "RFC 6979 deterministic signatures" but the implementation uses `ecdsa.Sign(rand.Reader, ...)` which produces non-deterministic signatures. This is a security-critical documentation error.
