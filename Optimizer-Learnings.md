@@ -141,3 +141,15 @@ Done. Merge conflicts on PR #148 resolved.
 **Errors Encountered/Fixed:**
 1. **RFC 6979 Comment Fixed** (`crypto/keys.go:362-374`)
 6. **"Zero allocations" Comment Fixed** (`crypto/keys.go:174`)
+
+## Session: 2026-02-03T15:39:54+02:00
+
+### Task: pr_feedback #148
+
+**Explicit Learnings:**
+   // Note: ECDSA signatures have inherent malleability. For any valid signature (r, s),
+
+**Errors Encountered/Fixed:**
+### Issues Resolved
+1. **Resolved merge conflict** - Merged main into the branch (main had refactored ECDSA keys into `crypto/ecdsa_keys.go`)
+3. **Fixed test assertion** - Updated test to match main's error message format
