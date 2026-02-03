@@ -224,3 +224,13 @@ The TOCTOU race in `Load()` needs to be fixed before this can be merged - a simp
 
 **Errors Encountered/Fixed:**
 No further action was required - the issue was already resolved.
+
+## Session: 2026-02-03T15:31:39+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+The PR cannot be merged until the blocking issues (1-3) are resolved. The secp256k1 implementation using dcrd is solid; we just need secp256r1 brought up to the same security standard.
