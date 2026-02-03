@@ -234,3 +234,13 @@ No further action was required - the issue was already resolved.
 
 **Errors Encountered/Fixed:**
 The PR cannot be merged until the blocking issues (1-3) are resolved. The secp256k1 implementation using dcrd is solid; we just need secp256r1 brought up to the same security standard.
+
+## Session: 2026-02-03T15:32:04+02:00
+
+### Task: pr_rereview #148
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+4. **Zeroize Limitations (Low)**: The ineffective zeroize implementation wasn't fixed or documented
