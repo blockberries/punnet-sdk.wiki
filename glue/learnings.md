@@ -15,3 +15,15 @@ Personal learnings and context for The Glue.
 
 **Errors Encountered/Fixed:**
 4. **Follow-up tracking** - ✅ Issue #98 created for proper error handling
+
+## Session: 2026-02-03T11:02:46+02:00
+
+### Task: issue #98
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+I've fixed the errcheck warnings for deferred `Close()` and `Flush()` calls as requested in issue #98.
+- `capability/account.go`: Modified `IterateAccounts` to use a named return value with a deferred function that captures `iter.Close()` errors
+- `cached_store_test.go`: Replaced all `defer store.Close()` with `t.Cleanup()` / `b.Cleanup()` with error checking; added error checking to `store.Flush(ctx)` calls
