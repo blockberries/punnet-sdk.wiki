@@ -1851,3 +1851,17 @@ Both PRs have been **MERGED** and all previously identified follow-up issues hav
 3. **Benchmark doesn't check `Sign()` errors** — Raised by Tinkerer
    - **Assessment:** Design decision discussed and resolved in-PR. Both functions serve different abstraction levels.
    - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
+
+## Session: 2026-02-04T13:59:17+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| CurveOrder()/HalfCurveOrder() return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+| secp256r1 should also support uncompressed format for consistency | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
