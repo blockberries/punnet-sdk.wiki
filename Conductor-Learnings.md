@@ -597,3 +597,13 @@ pr #184
 
 **Errors Encountered/Fixed:**
 **What was fixed**: Issue #185 — `CurveOrder()` and `HalfCurveOrder()` previously returned direct references to package-level `*big.Int` constants. If a caller inadvertently mutated the returned value (e.g., during arithmetic operations), it would corrupt the constant for all subsequent callers. The fix returns `new(big.Int).Set(...)` defensive copies.
+
+## Session: 2026-02-04T06:16:59+02:00
+
+### Task: pr #186
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- ✅ Correct placement in CHANGELOG under both "Fixed" and "Security" sections
