@@ -1357,3 +1357,16 @@ The documentation issues were already tracked and resolved. Tinkerer's suggestio
 6. **Benchmark doesn't check errors** — Tinkerer noted benchmark ignores Sign() errors
 - Trivial observations (benchmark error checking)
 Both PRs have been merged with all critical concerns addressed before merge, and all substantive follow-up work has been tracked and resolved.
+
+## Session: 2026-02-04T07:15:54+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+5. **Benchmark doesn't check errors** - Tinkerer noted `key.Sign(message)` error ignored
+| #167 | Benchmark error checking | Trivial observation | Not substantive |
+**Outcome:** No new follow-up issues needed. Both PRs have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all CLOSED as resolved:
+The minor observations (benchmark error checking, malformed prefix testing, VerifyLowSOnly API) were explicitly marked as non-blocking exploratory suggestions and do not warrant separate issue tracking.
