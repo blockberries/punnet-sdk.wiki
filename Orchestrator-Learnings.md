@@ -1837,3 +1837,17 @@ Both PRs have been **MERGED** and all previously identified follow-up issues hav
 - Non-substantive observations (benchmark error checking, `VerifyLowSOnly()` API suggestion) were exploratory comments, not actionable deferred work
   - Issue #179 (secp256r1 uncompressed format support for consistency) — **CLOSED**, resolved
   - Issue #182 (flaky tests) — **CLOSED**, resolved
+
+## Session: 2026-02-04T13:48:15+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Status:** ✅ Already tracked in Issue #185 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
+3. **Benchmark doesn't check `Sign()` errors** — Raised by Tinkerer
+   - **Assessment:** Design decision discussed and resolved in-PR. Both functions serve different abstraction levels.
+   - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
