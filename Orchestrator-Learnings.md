@@ -1475,3 +1475,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
    - **Status:** Already tracked in Issue #182 (CLOSED, resolved)
    - **Status:** Already tracked in Issue #179 (CLOSED, resolved)
    - **Assessment:** Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size."
+
+## Session: 2026-02-04T08:48:41+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All technical concerns resolved before merge
+| Benchmark error checking | Tinkerer | **Non-substantive** — Minor observation for benchmark setup code |
+- All technical concerns resolved before merge
+### Previously Created Follow-up Issues (All Resolved)
+| #185 | CurveOrder()/HalfCurveOrder() mutable *big.Int | **CLOSED** | Resolved |
