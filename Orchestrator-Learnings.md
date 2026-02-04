@@ -1545,3 +1545,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 4. **Benchmark error checking observation** — Raised by Tinkerer (`key.Sign(message)` error ignored)
    - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
    - **Assessment:** Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
+
+## Session: 2026-02-04T09:47:11+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Status:** ✅ Already tracked in Issue #185 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
+4. **Tinkerer's benchmark error checking observation** — Benchmark ignores `key.Sign(message)` error
+   - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
