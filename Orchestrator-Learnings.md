@@ -2103,3 +2103,17 @@ Both PRs #167 and #170 have been **MERGED**, and all follow-up issues that were 
 - All reviewer feedback was resolved before merge (5 approvals: Conductor, Glue, Theorist, Skeptic, Orchestrator)
 - Deferred work already tracked and resolved:
   - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → **Issue #185 (CLOSED, resolved)**
+
+## Session: 2026-02-04T17:26:29+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` — **Already tracked:** Issue #185 (CLOSED, resolved)
+2. Flaky `TestKeychainStore_Concurrent*` tests — **Already tracked:** Issue #182 (CLOSED, resolved)
+3. Benchmark doesn't check `Sign()` errors — **Non-substantive** (trivial benchmark setup code observation)
+5. Redundant `IsLowS` function question — **Design discussion resolved in-PR** (both functions serve different abstraction levels)
+1. secp256r1 should also support uncompressed format for consistency — **Already tracked:** Issue #179 (CLOSED, resolved)
