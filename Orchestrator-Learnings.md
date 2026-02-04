@@ -1531,3 +1531,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 | CurveOrder()/HalfCurveOrder() mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+
+## Session: 2026-02-04T09:35:23+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Status:** ✅ Already tracked in Issue #185 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
+4. **Benchmark error checking observation** — Raised by Tinkerer (`key.Sign(message)` error ignored)
+   - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
+   - **Assessment:** Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
