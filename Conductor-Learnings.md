@@ -607,3 +607,13 @@ pr #184
 
 **Errors Encountered/Fixed:**
 - ✅ Correct placement in CHANGELOG under both "Fixed" and "Security" sections
+
+## Session: 2026-02-04T07:19:19+02:00
+
+### Task: pr_merge #186
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Issue fixed**: #185 — `CurveOrder()` and `HalfCurveOrder()` now return defensive copies (`new(big.Int).Set(...)`) instead of direct references to package-level constants, preventing accidental mutation that could corrupt cryptographic operations for all callers
