@@ -1420,3 +1420,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
 ### Previously Created Follow-up Issues (All Resolved)
 - Benchmark error checking observation → Trivial setup code, not substantive
 **Outcome:** No new follow-up issues needed. Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all CLOSED as resolved.
+
+## Session: 2026-02-04T08:03:36+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+5. **Benchmark doesn't check errors** - Minor observation about benchmark code ignoring `key.Sign()` errors. This is trivial and not substantive work for production code.
+3. **Tinkerer's malformed prefix test suggestion** - Marked as "non-blocking, just curiosity". The library (dcrd/secp256k1) already handles this validation, and Glue confirmed "the library will error appropriately on malformed keys even if they're the right size."
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+### Previously Created Follow-up Issues (All Resolved)
