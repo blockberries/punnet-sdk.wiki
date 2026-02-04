@@ -1963,3 +1963,17 @@ All substantive concerns raised during review have been tracked and resolved:
 | `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+
+## Session: 2026-02-04T15:30:23+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+3. Benchmark doesn't check `Sign()` errors — Tinkerer (trivial observation)
+4. Redundant `IsLowS` function question — Tinkerer, Conductor (design discussion resolved in-PR)
+- Issue #185 (mutable `*big.Int`) — **CLOSED**, resolved
+- Issue #182 (flaky tests) — **CLOSED**, resolved
+- Benchmark error checking — Non-substantive (trivial benchmark setup code)
