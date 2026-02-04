@@ -1725,3 +1725,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 - **All reviewer concerns tracked and resolved:**
   - Tinkerer's malformed prefix test suggestion — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
 **No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in issues that are now **CLOSED** as resolved:
+
+## Session: 2026-02-04T12:16:21+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| CurveOrder()/HalfCurveOrder() return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+**Finding:** No new issues needed. All substantive concerns tracked and resolved.
+| secp256r1 should also support uncompressed format | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
