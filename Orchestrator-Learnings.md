@@ -2239,3 +2239,17 @@ API Error: 500 {"type":"error","error":{"type":"api_error","message":"Internal s
 3. Benchmark doesn't check `Sign()` errors — Raised by Tinkerer
    - **Assessment:** Design discussion resolved in-PR (both functions serve different abstraction levels)
    - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
+
+## Session: 2026-02-04T19:20:24+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs #167 and #170 are **MERGED**, and the repository has **zero open issues**. All the follow-up issues identified during their reviews have been tracked and are now **CLOSED** as resolved:
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
