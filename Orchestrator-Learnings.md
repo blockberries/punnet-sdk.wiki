@@ -2631,3 +2631,17 @@ Both PRs have been **MERGED** and all substantive deferred work identified durin
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
 | secp256r1 should also support uncompressed format for consistency | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
+
+## Session: 2026-02-05T00:38:13+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **All concerns tracked and resolved**:
+  - `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` → **Issue #185 (CLOSED, resolved)**
+  - Flaky `TestKeychainStore_Concurrent*` tests → **Issue #182 (CLOSED, resolved)**
+  - Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code)
+  - Redundant `IsLowS` function question → **Design discussion resolved in-PR** (both functions serve different abstraction levels)
