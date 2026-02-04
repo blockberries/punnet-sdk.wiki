@@ -225,3 +225,13 @@ Fixed flaky `TestKeychainStore_Concurrent*` tests. Root cause was test isolation
 
 **Errors Encountered/Fixed:**
 Done. Merge conflicts on PR #186 resolved. The rebase incorporated main's changes while preserving the defensive copy implementation and tests.
+
+## Session: 2026-02-04T07:18:25+02:00
+
+### Task: pr_resolve_conflict #186
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Done. Merge conflicts on PR #186 resolved. 
