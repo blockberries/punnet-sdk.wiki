@@ -1629,3 +1629,15 @@ Both PRs #167 and #170 have been merged with all substantive reviewer feedback p
 3. **Benchmark doesn't check `Sign()` errors** — Raised by Tinkerer
    - **Already tracked:** Issue #179 (CLOSED, resolved)
    - **Already tracked:** Issue #182 (CLOSED, resolved)
+
+## Session: 2026-02-04T10:55:54+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Non-substantive — trivial benchmark setup code |
+### Previously Created Follow-up Issues (All Resolved)
+Both PRs #167 and #170 have been merged with all substantive reviewer feedback properly tracked in issues that are now **CLOSED** as resolved. The repository currently has **zero open issues** related to these items. No new follow-up issues are required.
