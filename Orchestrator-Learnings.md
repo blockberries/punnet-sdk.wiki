@@ -2225,3 +2225,17 @@ API Error: 500 {"type":"error","error":{"type":"api_error","message":"Internal s
   - Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
   - Benchmark error checking observation → **Non-substantive** (trivial benchmark setup code)
   - Redundant `IsLowS` function question → **Design discussion resolved in-PR** (both functions serve different abstraction levels)
+
+## Session: 2026-02-04T19:09:00+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Status:** ✅ Already tracked in Issue #185 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
+3. Benchmark doesn't check `Sign()` errors — Raised by Tinkerer
+   - **Assessment:** Design discussion resolved in-PR (both functions serve different abstraction levels)
+   - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
