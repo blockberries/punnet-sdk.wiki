@@ -2253,3 +2253,17 @@ Both PRs #167 and #170 are **MERGED**, and the repository has **zero open issues
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
+
+## Session: 2026-02-04T19:31:43+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Concerns Identified During Review (All Tracked/Resolved):**
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
+**Concerns Identified During Review (All Tracked/Resolved):**
+| Malformed prefix test suggestion (0x05 instead of 0x04) | Tinkerer | **Non-blocking curiosity** — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
