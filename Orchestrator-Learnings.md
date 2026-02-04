@@ -1669,3 +1669,17 @@ Both PRs #167 and #170 have been merged with all substantive reviewer feedback p
 - All reviewer concerns have been tracked and resolved:
 ### Previously Created Follow-up Issues (All Resolved)
 Both PRs #167 and #170 have been merged, and all substantive deferred work and reviewer feedback identified during their reviews has been properly tracked in issues that are now **CLOSED** as resolved. The repository currently has **zero open issues**.
+
+## Session: 2026-02-04T11:30:30+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| CurveOrder()/HalfCurveOrder() mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| secp256r1 should also support uncompressed format | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
