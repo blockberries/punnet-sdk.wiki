@@ -1168,3 +1168,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
 **All deferred work has already been tracked and resolved:**
 - All reviewer concerns (merge conflicts, CI) were resolved before merge
 - Tinkerer's batch error handling observation → Non-blocking suggestion for benchmark setup code, trivial edge case
+
+## Session: 2026-02-04T04:45:56+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback resolved before merge
+- Follow-up issues already created and resolved:
+- Follow-up issue already created and resolved:
+  - Issue #178 (Documentation inaccuracies — RFC 6979 claims, expected numbers) — **CLOSED**, resolved by PR #180 (MERGED)
+**No new follow-up issues needed.** All substantive deferred work and reviewer feedback from these three PRs has been properly tracked in existing issues, which are now all CLOSED as resolved:
