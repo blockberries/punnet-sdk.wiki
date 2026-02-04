@@ -2089,3 +2089,17 @@ Both PRs #167 and #170 have been **MERGED**, and all follow-up issues that were 
   - Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
   - Benchmark error checking observation → **Non-substantive** (trivial benchmark setup code)
   - Redundant `IsLowS` function question → **Design discussion resolved in-PR** (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper)
+
+## Session: 2026-02-04T17:15:02+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+- All reviewer feedback was resolved before merge (5 approvals: Conductor, Glue, Theorist, Skeptic, Orchestrator)
+- Deferred work already tracked and resolved:
+  - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → **Issue #185 (CLOSED, resolved)**
