@@ -2365,3 +2365,17 @@ All substantive concerns raised during review have already been tracked and reso
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
 **Finding:** No new issues needed. All substantive concerns were tracked and resolved.
+
+## Session: 2026-02-04T21:03:03+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+   - **Status:** ✅ Already tracked in Issue #185 (CLOSED, resolved)
+   - **Status:** ✅ Already tracked in Issue #182 (CLOSED, resolved)
+3. Benchmark doesn't check `Sign()` errors — Raised by Tinkerer
