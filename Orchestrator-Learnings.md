@@ -1767,3 +1767,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 3. **Benchmark doesn't check `Sign()` errors** — Raised by Tinkerer
    - **Assessment:** Design decision discussed and resolved in-PR. Both functions serve different abstraction levels (low-level vs algorithm-aware).
    - **Status:** ✅ Already tracked in Issue #179 (CLOSED, resolved)
+
+## Session: 2026-02-04T12:50:28+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback was resolved before merge (5 approvals)
+- All deferred work already tracked and resolved:
+  - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → **Already tracked:** Issue #185 (CLOSED, resolved)
+  - Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
+  - Benchmark error checking observation → **Non-substantive** (trivial benchmark setup code)
