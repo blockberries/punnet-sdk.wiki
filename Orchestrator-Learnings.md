@@ -1262,3 +1262,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
 | #167 | PR | **MERGED** | No new issues needed — All deferred work tracked and resolved |
 ### Previously Created Follow-up Issues (All Resolved)
 **Outcome:** No new follow-up issues needed. All substantive deferred work and reviewer feedback from PRs #167, #170, and #172 has been properly tracked in existing issues, which are now all CLOSED as resolved.
+
+## Session: 2026-02-04T06:06:25+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+  - secp256r1 consistency was already tracked in Issue #179 (CLOSED, resolved)
+- Unaddressed feedback: All resolved
+  - Theorist noted documentation inaccuracies (RFC 6979 claims, expected numbers) — Already tracked in Issue #178 (CLOSED, resolved by PR #180)
+- Unaddressed feedback: All resolved before merge
+The documentation issues were already tracked and resolved. Tinkerer's suggestions about larger data sizes and batch verification were exploratory curiosity, not concrete deferred work.
