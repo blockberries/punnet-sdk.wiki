@@ -577,3 +577,13 @@ The CHANGELOG documents breaking changes for the upcoming release, providing mig
 ## Session: 2026-02-04T02:22:17+02:00
 
 pr #184
+
+## Session: 2026-02-04T02:26:56+02:00
+
+### Task: pr_merge #184
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**What was fixed**: The PR addresses flaky concurrent keychain tests by implementing a dual-phase cleanup strategy — cleaning both BEFORE and AFTER each test. This handles the edge case where `t.Cleanup()` only runs post-test completion, leaving orphaned keys when tests fail mid-execution. The `cleanupKeychainWithKnownKeys()` helper bypasses the potentially corrupt index by directly deleting keys by known naming patterns.
