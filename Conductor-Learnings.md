@@ -587,3 +587,13 @@ pr #184
 
 **Errors Encountered/Fixed:**
 **What was fixed**: The PR addresses flaky concurrent keychain tests by implementing a dual-phase cleanup strategy — cleaning both BEFORE and AFTER each test. This handles the edge case where `t.Cleanup()` only runs post-test completion, leaving orphaned keys when tests fail mid-execution. The `cleanupKeychainWithKnownKeys()` helper bypasses the potentially corrupt index by directly deleting keys by known naming patterns.
+
+## Session: 2026-02-04T06:13:21+02:00
+
+### Task: pr_merge #187
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**What was fixed**: Issue #185 — `CurveOrder()` and `HalfCurveOrder()` previously returned direct references to package-level `*big.Int` constants. If a caller inadvertently mutated the returned value (e.g., during arithmetic operations), it would corrupt the constant for all subsequent callers. The fix returns `new(big.Int).Set(...)` defensive copies.
