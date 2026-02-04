@@ -2061,3 +2061,17 @@ Both PRs #167 and #170 have been **MERGED**, and all follow-up issues that were 
   - Benchmark error checking observation (trivial benchmark setup code)
   - Redundant `IsLowS` function question (design discussion resolved in-PR)
 - All reviewer feedback was resolved before merge (5 approvals: Conductor, Orchestrator, Theorist, Glue, Tinkerer)
+
+## Session: 2026-02-04T16:51:57+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+### Previously Created Follow-up Issues (All Resolved)
+| Malformed prefix test (0x05 instead of 0x04) | Tinkerer | Non-blocking curiosity — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Non-substantive — trivial benchmark setup code observation |
