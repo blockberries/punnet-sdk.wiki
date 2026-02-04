@@ -1489,3 +1489,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
 - All technical concerns resolved before merge
 ### Previously Created Follow-up Issues (All Resolved)
 | #185 | CurveOrder()/HalfCurveOrder() mutable *big.Int | **CLOSED** | Resolved |
+
+## Session: 2026-02-04T09:00:36+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Non-substantive — trivial benchmark setup code |
+### Previously Created Follow-up Issues (All Resolved)
+Both PRs #167 and #170 have been merged, and all substantive deferred work and reviewer feedback identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
+1. **Security/correctness concerns** (mutable `*big.Int`) → Tracked and resolved in Issue #185
+2. **Flaky tests** → Tracked and resolved in Issue #182  
