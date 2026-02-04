@@ -390,3 +390,13 @@ The PR cannot be merged until the scalar padding bug is fixed and RFC 6979 compl
 
 **Errors Encountered/Fixed:**
 Merge conflicts resolved. PR #184 is now `MERGEABLE`.
+
+## Session: 2026-02-04T06:10:13+02:00
+
+### Task: issue #185
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+1. **Fixed the security issue**: `CurveOrder()` and `HalfCurveOrder()` now return defensive copies (`new(big.Int).Set(...)`) instead of raw pointers to package-level constants
