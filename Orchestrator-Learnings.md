@@ -1823,3 +1823,17 @@ Both PRs have been **MERGED** and all previously identified follow-up issues hav
   2. Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
   3. Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code observation)
 - All reviewer feedback was resolved before merge (5 approvals: Conductor, Orchestrator, Theorist, Glue, Tinkerer)
+
+## Session: 2026-02-04T13:36:51+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+  - Issue #182 (flaky `TestKeychainStore_Concurrent*` tests) — **CLOSED**, resolved
+  - Issue #185 (CurveOrder()/HalfCurveOrder() mutable `*big.Int`) — **CLOSED**, resolved
+- Non-substantive observations (benchmark error checking, `VerifyLowSOnly()` API suggestion) were exploratory comments, not actionable deferred work
+  - Issue #179 (secp256r1 uncompressed format support for consistency) — **CLOSED**, resolved
+  - Issue #182 (flaky tests) — **CLOSED**, resolved
