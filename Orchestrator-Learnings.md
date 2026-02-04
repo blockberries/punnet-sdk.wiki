@@ -1128,3 +1128,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
   - **Already tracked:** Issue #182 (CLOSED) — Created during previous oversight, resolved
 **Outcome:** No new follow-up issues needed. All suggestions already tracked and resolved.
   - **Already tracked:** Issue #178 (CLOSED) — Created during previous oversight, resolved
+
+## Session: 2026-02-04T04:10:54+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **Reviewer feedback**: All resolved before merge
+- **Reviewer feedback**: All resolved before merge (5 approvals)
+- **Status**: ✅ Complete — all follow-up tracked and resolved
+  - Tinkerer's batch error handling observation → Non-blocking suggestion, not substantive
+- **Reviewer feedback**: All resolved before merge (5 approvals)
