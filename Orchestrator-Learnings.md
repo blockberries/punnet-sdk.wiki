@@ -1434,3 +1434,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
 | #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
 | #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
 ### Previously Created Follow-up Issues (All Resolved)
+
+## Session: 2026-02-04T08:14:56+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+4. **Tinkerer's benchmark error checking observation** — Benchmark ignores `key.Sign(message)` error
+   - **Assessment:** Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
+### Previously Created Follow-up Issues (All Resolved)
+All substantive deferred work and reviewer feedback from PRs #167 and #170 has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
+- Security/correctness concerns → Tracked and resolved
