@@ -2645,3 +2645,17 @@ Both PRs have been **MERGED** and all substantive deferred work identified durin
   - Flaky `TestKeychainStore_Concurrent*` tests → **Issue #182 (CLOSED, resolved)**
   - Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code)
   - Redundant `IsLowS` function question → **Design discussion resolved in-PR** (both functions serve different abstraction levels)
+
+## Session: 2026-02-05T00:49:54+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
