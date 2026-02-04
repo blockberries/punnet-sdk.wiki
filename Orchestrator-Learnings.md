@@ -2295,3 +2295,17 @@ Both PRs #167 and #170 are **MERGED**, and the repository has **zero open issues
 - All reviewer concerns were tracked and resolved  
 ### Previously Created Follow-up Issues (All Resolved)
 1. **Tinkerer's benchmark error checking observation** — Trivial benchmark setup code observation, not substantive work
+
+## Session: 2026-02-04T20:06:45+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
+**Finding:** No new issues needed. All substantive concerns were tracked and resolved.
