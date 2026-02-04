@@ -215,3 +215,13 @@ Done. Merge conflicts on PR #167 resolved.
 **Errors Encountered/Fixed:**
 Fixed flaky `TestKeychainStore_Concurrent*` tests. Root cause was test isolation failure:
 1. **Problem**: When running with `-count=N`, tests reused the same service name (based on `t.Name()`), causing "key already exists" errors from stale keychain data between runs.
+
+## Session: 2026-02-04T06:15:55+02:00
+
+### Task: pr_resolve_conflict #186
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Done. Merge conflicts on PR #186 resolved. The rebase incorporated main's changes while preserving the defensive copy implementation and tests.
