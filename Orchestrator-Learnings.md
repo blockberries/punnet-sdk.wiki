@@ -1711,3 +1711,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 | secp256r1 should also support uncompressed format | Conductor, Tinkerer | ✅ **Tracked:** Issue #179 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+
+## Session: 2026-02-04T12:05:06+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- **All reviewer concerns tracked and resolved:**
+  - Tinkerer's benchmark error checking observation — Trivial benchmark setup code
+- **All reviewer concerns tracked and resolved:**
+  - Tinkerer's malformed prefix test suggestion — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
+**No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in issues that are now **CLOSED** as resolved:
