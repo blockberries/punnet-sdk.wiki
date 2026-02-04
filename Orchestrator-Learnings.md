@@ -1809,3 +1809,17 @@ Both PRs have been **MERGED** and all previously identified follow-up issues hav
   - Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code observation)
   - secp256r1 should also support uncompressed format for consistency → **Already tracked:** Issue #179 (CLOSED, resolved)
   - Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
+
+## Session: 2026-02-04T13:25:28+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback was resolved before merge (5 approvals: Conductor, Glue, Theorist, Skeptic, Orchestrator)
+  1. `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` → **Already tracked:** Issue #185 (CLOSED, resolved)
+  2. Flaky `TestKeychainStore_Concurrent*` tests → **Already tracked:** Issue #182 (CLOSED, resolved)
+  3. Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code observation)
+- All reviewer feedback was resolved before merge (5 approvals: Conductor, Orchestrator, Theorist, Glue, Tinkerer)
