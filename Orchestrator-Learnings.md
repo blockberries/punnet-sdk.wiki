@@ -1345,3 +1345,15 @@ The documentation issues were already tracked and resolved. Tinkerer's suggestio
 | #167 | PR | **MERGED** | No new issues needed — all follow-up tracked and resolved |
 | #170 | PR | **MERGED** | No new issues needed — all follow-up tracked and resolved |
 **Previously Created Follow-up Issues (All Resolved):**
+
+## Session: 2026-02-04T07:04:09+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+6. **Benchmark doesn't check errors** — Tinkerer noted benchmark ignores Sign() errors
+- Trivial observations (benchmark error checking)
+Both PRs have been merged with all critical concerns addressed before merge, and all substantive follow-up work has been tracked and resolved.
