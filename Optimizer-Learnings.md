@@ -204,3 +204,14 @@ Done. Merge conflicts on PR #167 resolved.
 
 **Errors Encountered/Fixed:**
 1. **Fixed RFC 6979 documentation** - Both secp256k1 and secp256r1 now correctly documented as using RFC 6979 deterministic nonce generation (the original issue premise was outdated - PR #165 added RFC 6979 to secp256r1 before issue #178 was filed)
+
+## Session: 2026-02-04T02:17:37+02:00
+
+### Task: issue #182
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Fixed flaky `TestKeychainStore_Concurrent*` tests. Root cause was test isolation failure:
+1. **Problem**: When running with `-count=N`, tests reused the same service name (based on `t.Name()`), causing "key already exists" errors from stale keychain data between runs.
