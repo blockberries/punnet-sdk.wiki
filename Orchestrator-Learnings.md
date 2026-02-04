@@ -1114,3 +1114,17 @@ Issue #147 was resolved by PR #173. The security test vectors are covered. Now l
   - Batch error handling in setup — minor suggestion, not substantive enough for separate issue
 - **Action**: No new issues needed — already tracked and resolved
 ### Previously Created Follow-up Issues (All Resolved)
+
+## Session: 2026-02-04T03:59:11+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback resolved before merge
+  - **Already tracked:** Issue #179 (CLOSED) — Created during previous oversight, resolved
+  - **Already tracked:** Issue #182 (CLOSED) — Created during previous oversight, resolved
+**Outcome:** No new follow-up issues needed. All suggestions already tracked and resolved.
+  - **Already tracked:** Issue #178 (CLOSED) — Created during previous oversight, resolved
