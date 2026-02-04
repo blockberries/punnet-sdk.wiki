@@ -1697,3 +1697,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — Trivial benchmark setup code observation |
 | secp256r1 should also support uncompressed format | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+
+## Session: 2026-02-04T11:53:17+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| secp256r1 should also support uncompressed format | Conductor, Tinkerer | ✅ **Tracked:** Issue #179 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
