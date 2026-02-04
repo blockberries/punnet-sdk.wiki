@@ -1461,3 +1461,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
 - Minor observations (benchmark error checking, `VerifyLowSOnly()` API suggestion) were non-blocking exploratory comments, not substantive deferred work
 - All reviewer concerns were resolved before merge
 **No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved. The repository currently has **zero open issues**.
+
+## Session: 2026-02-04T08:37:49+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Status:** Already tracked in Issue #185 (CLOSED, resolved)
+3. **Benchmark doesn't check errors** — Tinkerer noted `key.Sign(message)` error ignored
+   - **Status:** Already tracked in Issue #182 (CLOSED, resolved)
+   - **Status:** Already tracked in Issue #179 (CLOSED, resolved)
+   - **Assessment:** Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size."
