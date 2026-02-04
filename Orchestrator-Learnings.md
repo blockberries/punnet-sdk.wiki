@@ -1503,3 +1503,17 @@ All substantive deferred work and reviewer feedback from PRs #167 and #170 has b
 Both PRs #167 and #170 have been merged, and all substantive deferred work and reviewer feedback identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
 1. **Security/correctness concerns** (mutable `*big.Int`) → Tracked and resolved in Issue #185
 2. **Flaky tests** → Tracked and resolved in Issue #182  
+
+## Session: 2026-02-04T09:12:44+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback was resolved before merge (5 approvals)
+| CurveOrder()/HalfCurveOrder() mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark error checking | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+- All reviewer feedback was resolved before merge (5 approvals)
