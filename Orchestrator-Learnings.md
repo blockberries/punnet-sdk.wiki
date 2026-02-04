@@ -1615,3 +1615,17 @@ Both PRs #167 and #170 have been merged with all substantive reviewer feedback p
 - All concerns raised during review have been tracked and resolved:
 ### Previously Created Follow-up Issues (All Resolved)
 **Outcome:** No new follow-up issues needed. Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in issues that are now closed as resolved. The repository currently has **zero open issues**.
+
+## Session: 2026-02-04T10:44:16+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Already tracked:** Issue #185 (CLOSED, resolved)
+   - **Already tracked:** Issue #182 (CLOSED, resolved)
+3. **Benchmark doesn't check `Sign()` errors** — Raised by Tinkerer
+   - **Already tracked:** Issue #179 (CLOSED, resolved)
+   - **Already tracked:** Issue #182 (CLOSED, resolved)
