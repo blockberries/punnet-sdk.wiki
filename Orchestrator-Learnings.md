@@ -1517,3 +1517,17 @@ Both PRs #167 and #170 have been merged, and all substantive deferred work and r
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark error checking | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 - All reviewer feedback was resolved before merge (5 approvals)
+
+## Session: 2026-02-04T09:24:10+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer feedback was resolved before merge (5 approvals)
+- Merge conflicts were fixed
+| CurveOrder()/HalfCurveOrder() mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
