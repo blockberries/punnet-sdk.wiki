@@ -2519,3 +2519,17 @@ All three previously created follow-up issues (#179, #182, #185) are **CLOSED** 
 3. **Malformed prefix test suggestion** (Tinkerer, PR #170) — Non-blocking curiosity; Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
 4. **Redundant `IsLowS` function question** (Tinkerer/Conductor, PR #167) — Design discussion resolved in-PR (both functions serve different abstraction levels)
 The repository has **zero open issues** related to these items. All blocking review concerns were resolved before the PRs were merged, and all substantive follow-up work has been properly tracked and resolved.
+
+## Session: 2026-02-04T23:08:23+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
