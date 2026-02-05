@@ -2939,3 +2939,17 @@ Good. The repository has **zero open issues**. All previously identified follow-
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
+
+## Session: 2026-02-05T04:51:47+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| **#167** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| **#170** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+### Previously Created Follow-up Issues (All Resolved)
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Trivial benchmark setup code — not substantive |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
