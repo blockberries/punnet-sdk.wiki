@@ -3219,3 +3219,17 @@ Both PRs have been **MERGED** and all substantive deferred work identified durin
 - All reviewer feedback resolved before merge
 - Concerns tracked and resolved:
   - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` → Issue #185 (CLOSED, resolved)
+
+## Session: 2026-02-05T08:42:34+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- Benchmark doesn't check `Sign()` errors — trivial benchmark setup code
+- Redundant `IsLowS` function question — design discussion resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper)
+- Malformed prefix test suggestion (0x05 instead of 0x04) — Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
+**No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
+The repository currently has **zero open issues** related to these items. All blocking review concerns were resolved before the PRs were merged, and all substantive follow-up work has been properly tracked and resolved.
