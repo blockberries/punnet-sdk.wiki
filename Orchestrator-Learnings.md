@@ -3860,3 +3860,17 @@ All substantive concerns from reviews were already tracked and resolved:
   - Benchmark error checking (trivial setup code)
   - Redundant `IsLowS` function question (design discussion resolved in-PR)
 - All reviewer feedback resolved before merge (5 approvals)
+
+## Session: 2026-02-05T19:59:41+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**No new follow-up issues needed.** Both PRs have been merged and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | PR #167 (Conductor, Tinkerer, Theorist) | Issue #185 — CLOSED, resolved |
+| Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | Issue #182 — CLOSED, resolved |
+| secp256r1 should support uncompressed format | PR #170 (Conductor, Tinkerer) | Issue #179 — CLOSED, resolved |
+- Benchmark doesn't check `Sign()` errors — trivial benchmark setup code
