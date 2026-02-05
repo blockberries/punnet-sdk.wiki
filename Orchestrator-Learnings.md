@@ -3958,3 +3958,17 @@ All substantive concerns from reviews were already tracked and resolved:
 - Flaky `TestKeychainStore_Concurrent*` tests (Glue) → **Issue #182 (CLOSED, resolved)**
 - Benchmark error checking (Tinkerer) → Non-substantive (trivial benchmark setup code)
 - Redundant `IsLowS` function question (Tinkerer, Conductor) → Design discussion resolved in-PR
+
+## Session: 2026-02-05T21:20:32+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs have been merged and extensively reviewed. All substantive concerns raised during review have already been tracked and resolved:
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist (PR #167) | Issue #185 — **CLOSED**, resolved |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue (PR #170) | Issue #182 — **CLOSED**, resolved |
+| secp256r1 should also support uncompressed format | Conductor, Tinkerer (PR #170) | Issue #179 — **CLOSED**, resolved |
+- Benchmark doesn't check `Sign()` errors — trivial benchmark setup code
