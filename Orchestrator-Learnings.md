@@ -3874,3 +3874,17 @@ All substantive concerns from reviews were already tracked and resolved:
 | Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | Issue #182 — CLOSED, resolved |
 | secp256r1 should support uncompressed format | PR #170 (Conductor, Tinkerer) | Issue #179 — CLOSED, resolved |
 - Benchmark doesn't check `Sign()` errors — trivial benchmark setup code
+
+## Session: 2026-02-05T20:11:57+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | Already tracked: Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | Already tracked: Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Non-substantive — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR |
+| secp256r1 should also support uncompressed format | Conductor, Tinkerer | Already tracked: Issue #179 (CLOSED, resolved) |
