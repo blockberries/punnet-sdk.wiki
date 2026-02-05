@@ -3233,3 +3233,17 @@ Both PRs have been **MERGED** and all substantive deferred work identified durin
 - Malformed prefix test suggestion (0x05 instead of 0x04) — Non-blocking curiosity. Glue confirmed "the library will error appropriately on malformed keys even if they're the right size"
 **No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
 The repository currently has **zero open issues** related to these items. All blocking review concerns were resolved before the PRs were merged, and all substantive follow-up work has been properly tracked and resolved.
+
+## Session: 2026-02-05T08:54:21+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Malformed prefix test (0x05) | Tinkerer | **Non-blocking curiosity** — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
+| secp256r1 consistency | Conductor, Tinkerer | ✅ **Already tracked:** Issue #179 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+### Previously Created Follow-up Issues (All Resolved)
+**No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved.
