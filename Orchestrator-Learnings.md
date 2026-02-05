@@ -3652,3 +3652,17 @@ Both PRs have been **MERGED** and I found that all substantive work has already 
 - ✅ All concerns tracked and resolved in Issues #182 (flaky tests) and #185 (CurveOrder mutability)
 - Non-substantive observations (benchmark error checking, API redundancy questions) were exploratory comments
 **No new follow-up issues needed.** The repository currently has **zero open issues**, and all deferred work from these PRs has been properly tracked and closed as resolved.
+
+## Session: 2026-02-05T17:10:18+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+I have completed my review of items #167 and #170. Both are **MERGED** pull requests, and all substantive follow-up work has already been properly tracked and resolved.
+**All concerns tracked and resolved:**
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
+**All concerns tracked and resolved:**
