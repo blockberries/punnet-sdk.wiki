@@ -3065,3 +3065,17 @@ Based on my comprehensive review, both PRs #167 and #170 have been **MERGED**, a
 | **#170** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
 ### Concerns Identified During Reviews (All Tracked/Resolved)
 | `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+
+## Session: 2026-02-05T06:36:09+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+- All reviewer concerns tracked and resolved
+  - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → Issue #185 (CLOSED, resolved)
+  - Flaky `TestKeychainStore_Concurrent*` tests → Issue #182 (CLOSED, resolved)
