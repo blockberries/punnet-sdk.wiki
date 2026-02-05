@@ -3972,3 +3972,17 @@ Both PRs have been merged and extensively reviewed. All substantive concerns rai
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue (PR #170) | Issue #182 — **CLOSED**, resolved |
 | secp256r1 should also support uncompressed format | Conductor, Tinkerer (PR #170) | Issue #179 — **CLOSED**, resolved |
 - Benchmark doesn't check `Sign()` errors — trivial benchmark setup code
+
+## Session: 2026-02-05T21:31:22+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**No new follow-up issues needed.** Both PRs have been merged and all substantive deferred work has already been tracked and resolved:
+- `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → Issue #185 (CLOSED, resolved)
+- Flaky `TestKeychainStore_Concurrent*` tests → Issue #182 (CLOSED, resolved)
+- Benchmark error checking → Non-substantive (trivial benchmark setup code)
+- Redundant `IsLowS` function question → Design discussion resolved in-PR
