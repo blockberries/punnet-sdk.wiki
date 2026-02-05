@@ -4028,3 +4028,17 @@ All substantive concerns raised during review have already been tracked and reso
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue (PR #170) | Issue #182 — **CLOSED**, resolved |
 | secp256r1 should support uncompressed format for consistency | Conductor, Tinkerer (PR #170) | Issue #179 — **CLOSED**, resolved |
 | Benchmark documentation inaccuracies | Theorist | Issue #178 — **CLOSED**, resolved |
+
+## Session: 2026-02-05T22:16:01+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**No new follow-up issues needed.** Both PRs have been merged and all substantive deferred work identified during their reviews has been properly tracked and resolved:
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | PR #167 (Conductor, Tinkerer, Theorist) | Issue #185 — **CLOSED**, resolved |
+| Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | Issue #182 — **CLOSED**, resolved |
+| secp256r1 should also support uncompressed format | PR #170 (Conductor, Tinkerer) | Issue #179 — **CLOSED**, resolved |
+| Benchmark doesn't check `Sign()` errors | PR #167 (Tinkerer) | Non-substantive — trivial benchmark setup code |
