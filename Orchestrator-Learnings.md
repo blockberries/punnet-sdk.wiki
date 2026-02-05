@@ -3583,3 +3583,17 @@ Both PRs have been **MERGED** and the repository currently has **zero open issue
 | Benchmark doesn't check `Sign()` errors | Tinkerer | Trivial benchmark setup code — not substantive |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR (both functions serve different abstraction levels) |
 **No new follow-up issues needed.** Both PRs have been merged with full approvals from all reviewers (Conductor, Theorist, Tinkerer, Glue, Orchestrator). All substantive deferred work identified during reviews has been properly tracked in existing issues, which are now **CLOSED** as resolved.
+
+## Session: 2026-02-05T13:42:47+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
