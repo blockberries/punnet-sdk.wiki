@@ -3303,3 +3303,17 @@ Both PRs have been **MERGED**, and all substantive deferred work identified duri
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
 | Malformed prefix test suggestion (0x05) | Tinkerer | **Non-blocking curiosity** — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
+
+## Session: 2026-02-05T09:51:30+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs have been **MERGED** and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now **CLOSED** as resolved.
+#### PR #167 — Concerns Identified During Review (All Tracked/Resolved)
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code observation |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
