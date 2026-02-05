@@ -2953,3 +2953,17 @@ Good. The repository has **zero open issues**. All previously identified follow-
 ### Previously Created Follow-up Issues (All Resolved)
 | Benchmark doesn't check `Sign()` errors | Tinkerer | Trivial benchmark setup code — not substantive |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
+
+## Session: 2026-02-05T05:03:01+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| #167 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| #170 | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+### Concerns Identified During Review (All Tracked/Resolved)
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
