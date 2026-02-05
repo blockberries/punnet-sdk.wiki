@@ -3638,3 +3638,17 @@ Both PRs #167 and #170 have been **MERGED**, and I've confirmed that **all subst
 - Non-substantive observations (benchmark error checking, API redundancy discussion) were exploratory comments, not actionable work
 **All concerns tracked and resolved:**
 **No new follow-up issues are needed.** The repository has **zero open issues** related to these PRs. All substantive deferred work identified during the reviews has been properly tracked in follow-up issues (#179, #182, #185), which have all been successfully **CLOSED** as resolved.
+
+## Session: 2026-02-05T15:22:54+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs have been **MERGED** and I found that all substantive work has already been properly tracked and resolved:
+- ✅ All concerns tracked and resolved in Issues #179 (secp256r1 consistency) and #182 (flaky tests)
+- ✅ All concerns tracked and resolved in Issues #182 (flaky tests) and #185 (CurveOrder mutability)
+- Non-substantive observations (benchmark error checking, API redundancy questions) were exploratory comments
+**No new follow-up issues needed.** The repository currently has **zero open issues**, and all deferred work from these PRs has been properly tracked and closed as resolved.
