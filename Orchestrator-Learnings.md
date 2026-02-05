@@ -3833,3 +3833,16 @@ All substantive concerns from reviews were already tracked and resolved:
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR |
 #### PR #170 — Concerns Identified (All Tracked/Resolved)
 ### Previously Created Follow-up Issues (All Resolved)
+
+## Session: 2026-02-05T19:37:18+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR |
+- **All follow-up issues previously created:** CLOSED as resolved
+**No new follow-up issues needed.** Both PRs have been merged and all substantive deferred work identified during their reviews has been properly tracked in existing issues (#179, #182, #185), which are now all **CLOSED** as resolved.
