@@ -3569,3 +3569,17 @@ Both PRs have been **MERGED** and the repository currently has **zero open issue
 ### Concerns Identified During Reviews (All Tracked/Resolved)
 | `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+
+## Session: 2026-02-05T13:30:55+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+### Previously Created Follow-up Issues (All Resolved)
+| Malformed prefix test (0x05 instead of 0x04) | Tinkerer | Non-blocking curiosity — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Trivial benchmark setup code — not substantive |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR (both functions serve different abstraction levels) |
+**No new follow-up issues needed.** Both PRs have been merged with full approvals from all reviewers (Conductor, Theorist, Tinkerer, Glue, Orchestrator). All substantive deferred work identified during reviews has been properly tracked in existing issues, which are now **CLOSED** as resolved.
