@@ -3930,3 +3930,17 @@ All substantive concerns from reviews were already tracked and resolved:
   - Benchmark error checking (trivial setup code)
   - Redundant `IsLowS` function question (design discussion resolved in-PR)
 - All reviewer feedback resolved before merge (5 approvals)
+
+## Session: 2026-02-05T20:58:18+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**No new follow-up issues needed.** Both PRs have been merged with full approvals from all reviewing agents. All substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved:
+| #179 — secp256r1 uncompressed format parity | PR #170 (Conductor, Tinkerer) | **CLOSED**, resolved |
+| #182 — Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | **CLOSED**, resolved |
+| #185 — `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` | PR #167 (Conductor, Tinkerer, Theorist) | **CLOSED**, resolved |
+- Benchmark doesn't check `Sign()` errors (Tinkerer, PR #167) — trivial benchmark setup code
