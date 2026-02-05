@@ -4042,3 +4042,13 @@ All substantive concerns raised during review have already been tracked and reso
 | Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | Issue #182 — **CLOSED**, resolved |
 | secp256r1 should also support uncompressed format | PR #170 (Conductor, Tinkerer) | Issue #179 — **CLOSED**, resolved |
 | Benchmark doesn't check `Sign()` errors | PR #167 (Tinkerer) | Non-substantive — trivial benchmark setup code |
+
+## Session: 2026-02-05T22:27:26+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Memory updated. Future sessions will skip redundant reviews of these permanently resolved items.
