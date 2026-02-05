@@ -3679,3 +3679,17 @@ Both PRs have been merged and all substantive deferred work identified during th
 - Non-substantive: benchmark error checking, API redundancy discussion
 ### Previously Created Follow-up Issues (All Resolved)
 **No new follow-up issues needed.** All substantive deferred work and reviewer feedback from PRs #167 and #170 has been properly tracked in existing issues, which are now all **CLOSED** as resolved. The repository currently has **zero open issues**.
+
+## Session: 2026-02-05T17:32:16+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| **#167** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| **#170** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
