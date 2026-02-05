@@ -2967,3 +2967,17 @@ Good. The repository has **zero open issues**. All previously identified follow-
 ### Concerns Identified During Review (All Tracked/Resolved)
 | `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Already tracked:** Issue #185 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Already tracked:** Issue #182 (CLOSED, resolved) |
+
+## Session: 2026-02-05T05:14:04+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All reviewer concerns have been tracked and resolved:
+  - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` → **Issue #185 (CLOSED, resolved)**
+  - Flaky `TestKeychainStore_Concurrent*` tests → **Issue #182 (CLOSED, resolved)**
+  - Benchmark doesn't check `Sign()` errors → **Non-substantive** (trivial benchmark setup code)
+  - Redundant `IsLowS` function question → **Design discussion resolved in-PR** (both functions serve different abstraction levels)
