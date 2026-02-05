@@ -3079,3 +3079,17 @@ Based on my comprehensive review, both PRs #167 and #170 have been **MERGED**, a
 - All reviewer concerns tracked and resolved
   - `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` concern → Issue #185 (CLOSED, resolved)
   - Flaky `TestKeychainStore_Concurrent*` tests → Issue #182 (CLOSED, resolved)
+
+## Session: 2026-02-05T06:47:28+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
