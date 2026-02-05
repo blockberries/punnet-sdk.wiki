@@ -4014,3 +4014,17 @@ Both PRs have been merged and extensively reviewed. All substantive concerns rai
 | #182 — Flaky `TestKeychainStore_Concurrent*` tests | PR #170 (Glue) | **CLOSED**, resolved |
 | #185 — `CurveOrder()`/`HalfCurveOrder()` mutable `*big.Int` | PR #167 (Conductor, Tinkerer, Theorist) | **CLOSED**, resolved |
 - **Benchmark error checking** (Tinkerer, PR #167) — Trivial benchmark setup code
+
+## Session: 2026-02-05T22:04:23+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+All substantive concerns raised during review have already been tracked and resolved:
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist (PR #167) | Issue #185 — **CLOSED**, resolved |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue (PR #170) | Issue #182 — **CLOSED**, resolved |
+| secp256r1 should support uncompressed format for consistency | Conductor, Tinkerer (PR #170) | Issue #179 — **CLOSED**, resolved |
+| Benchmark documentation inaccuracies | Theorist | Issue #178 — **CLOSED**, resolved |
