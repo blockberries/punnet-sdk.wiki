@@ -3735,3 +3735,17 @@ The repository has **zero open issues**. Both PRs (#167 and #170) have been thor
 | Malformed prefix test suggestion (0x05 instead of 0x04) | Tinkerer | **Non-blocking curiosity** — Glue confirmed "the library will error appropriately" |
 ### Previously Created Follow-up Issues (All Resolved)
 **No new follow-up issues needed.** Both PRs #167 and #170 have been merged, and all substantive deferred work identified during their reviews has been properly tracked in existing issues, which are now all **CLOSED** as resolved.
+
+## Session: 2026-02-05T18:18:03+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs have been thoroughly reviewed and merged. All substantive deferred work has already been properly tracked and resolved:
+#### PR #167 — Concerns Identified (All Tracked/Resolved)
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
+| Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
