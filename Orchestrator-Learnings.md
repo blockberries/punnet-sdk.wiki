@@ -3135,3 +3135,17 @@ Both PRs have been **MERGED** and all substantive deferred work identified durin
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR (both functions serve different abstraction levels) |
 #### PR #170 — Reviewed Concerns (All Tracked/Resolved)
+
+## Session: 2026-02-05T07:33:20+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+| **#167** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+| **#170** | PR | **MERGED** | No new issues needed — all deferred work tracked and resolved |
+**Concerns Identified During Review (All Tracked/Resolved):**
+| `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
+| Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
