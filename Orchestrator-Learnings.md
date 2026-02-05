@@ -3023,3 +3023,17 @@ Both PRs #167 and #170 have been **MERGED**, and all three follow-up issues (#17
 | `CurveOrder()`/`HalfCurveOrder()` return mutable `*big.Int` | Conductor, Tinkerer, Theorist | ✅ **Tracked:** Issue #185 (CLOSED, resolved) |
 | Flaky `TestKeychainStore_Concurrent*` tests | Glue | ✅ **Tracked:** Issue #182 (CLOSED, resolved) |
 | Benchmark doesn't check `Sign()` errors | Tinkerer | **Non-substantive** — trivial benchmark setup code |
+
+## Session: 2026-02-05T06:01:12+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+Both PRs have been **MERGED** and all substantive deferred work identified during their reviews has already been tracked in existing issues, which are now **CLOSED** as resolved:
+#### Previously Created Follow-up Issues (All Resolved)
+| Benchmark doesn't check `Sign()` errors | Tinkerer | Trivial benchmark setup code — not substantive |
+| Redundant `IsLowS` function question | Tinkerer, Conductor | Design discussion resolved in-PR (both functions serve different abstraction levels: low-level with raw curve params vs. algorithm-aware convenience wrapper) |
+| Malformed prefix test suggestion (0x05 instead of 0x04) | Tinkerer | Non-blocking curiosity — Glue confirmed "the library will error appropriately on malformed keys even if they're the right size" |
