@@ -3791,3 +3791,17 @@ Both PRs have been **MERGED** and have been thoroughly reviewed in previous over
 | Redundant `IsLowS` function question | Tinkerer, Conductor | **Design discussion** — resolved in-PR |
 **Concerns Identified During Review (All Tracked/Resolved):**
 ### Previously Created Follow-up Issues (All Resolved)
+
+## Session: 2026-02-05T19:02:58+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+- All concerns tracked and resolved
+- Follow-up issues (#182, #185) already created and **CLOSED** as resolved
+- All concerns tracked and resolved
+  - **#179** — secp256r1 consistency (resolved)
+  - **#182** — Flaky concurrent tests (resolved)
