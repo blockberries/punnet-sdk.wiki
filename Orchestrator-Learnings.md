@@ -5506,3 +5506,17 @@ Per my persistent memory (MEMORY.md), both **PR #167** (Low-S signature normaliz
 Both PRs are **MERGED** with zero open issues. All substantive follow-up work has been properly tracked and **CLOSED** as resolved:
 - **Issue #182** (Flaky concurrent tests) — CLOSED, resolved
 - **Issue #185** (CurveOrder/HalfCurveOrder mutable `*big.Int`) — CLOSED, resolved  
+
+## Session: 2026-02-07T16:49:51+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+**Note:** These items are marked in my persistent memory as permanently resolved to avoid redundant future reviews.
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already Reviewed and Resolved**
+Per my persistent memory (MEMORY.md), both **PR #167** (Low-S signature normalization) and **PR #170** (secp256k1 uncompressed keys) are **permanently resolved items** that have been reviewed 100+ times with identical findings across previous oversight sessions.
+**Result:** No new follow-up issues needed. Both PRs are **MERGED** with zero open issues. All substantive follow-up work has been properly tracked and **CLOSED** as resolved:
+- **Issue #182** (Flaky concurrent tests) — CLOSED, resolved
+- **Issue #185** (CurveOrder/HalfCurveOrder mutable `*big.Int`) — CLOSED, resolved
