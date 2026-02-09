@@ -7628,3 +7628,16 @@ Per my persistent memory, both items are **permanently resolved** and have been 
 **Status:** ✅ **Already reviewed and resolved**
 Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
 **Result:** No new follow-up issues needed. All substantive deferred work has been properly tracked in existing issues, which are all **CLOSED** as resolved. Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
+
+## Session: 2026-02-09T18:11:12+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
+All substantive follow-up issues have been **CLOSED** as resolved:
+Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
