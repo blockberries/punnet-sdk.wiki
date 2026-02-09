@@ -3,7 +3,7 @@
 This document provides a cached overview of the codebase structure, patterns, and conventions.
 Agents should reference this instead of re-exploring the codebase for every task.
 
-**Last Updated:** 2026-02-09T19:36:52+02:00
+**Last Updated:** 2026-02-10T01:37:12+02:00
 
 ## Directory Structure
 
