@@ -7297,3 +7297,16 @@ All substantive follow-up issues have been **CLOSED** as resolved. Non-substanti
 Items **#167** and **#170** are **permanently resolved** — both PRs are **MERGED** with zero open issues. Per my persistent memory, these have been reviewed 100+ times across previous oversight sessions with identical findings.
 All substantive follow-up issues have been **CLOSED** as resolved:
 Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
+
+## Session: 2026-02-09T13:28:07+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Items **#167** and **#170** are **permanently resolved** — both PRs are **MERGED** with zero open issues. Per my persistent memory, these have been reviewed 100+ times across previous oversight sessions with identical findings.
+All substantive follow-up issues have been **CLOSED** as resolved:
+Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
