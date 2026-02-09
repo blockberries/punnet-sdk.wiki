@@ -7908,3 +7908,16 @@ Non-substantive observations (benchmark error checking, `IsLowS` API redundancy 
    - **Zero open issues** — consistent with my persistent memory; all previously tracked work has been resolved
 3. **Permanently Resolved Items** (per my memory — DO NOT re-review):
    - Issue #52 (CI with race detection) — CLOSED, resolved by PR #40
+
+## Session: 2026-02-09T21:57:14+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
+All substantive follow-up issues have been **CLOSED** as resolved:
+Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
