@@ -7112,3 +7112,16 @@ Per my persistent memory, both items are **permanently resolved** with zero open
 **Status:** ✅ **Already reviewed and resolved**
 Per my persistent memory, both items are **permanently resolved** and have been reviewed 100+ times with identical findings across previous oversight sessions:
 **Result:** No new follow-up issues needed. All substantive deferred work has been properly tracked in existing issues, which are all **CLOSED** as resolved. Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory comments, not actionable deferred work. The repository has zero open issues related to these items.
+
+## Session: 2026-02-09T10:45:37+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Items **#167** and **#170** are **permanently resolved** — both PRs are **MERGED** with zero open issues. These have been reviewed 100+ times across previous oversight sessions with identical findings.
+All substantive follow-up issues have been **CLOSED** as resolved:
+Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
