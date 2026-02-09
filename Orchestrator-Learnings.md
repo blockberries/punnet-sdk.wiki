@@ -8077,3 +8077,15 @@ Non-substantive observations (benchmark error checking, `IsLowS` API redundancy 
 Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
 All substantive follow-up issues have been **CLOSED** as resolved:
 Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
+
+## Session: 2026-02-10T00:19:53+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Both items are **permanently resolved** per my persistent memory and have been reviewed 100+ times with identical findings:
+**Result:** No new follow-up issues needed. All substantive deferred work has been properly tracked in existing issues, which are all **CLOSED** as resolved. Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work. The repository has zero open issues related to these items.
