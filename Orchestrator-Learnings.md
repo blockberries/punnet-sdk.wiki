@@ -7896,3 +7896,15 @@ Non-substantive observations (benchmark error checking, `IsLowS` API redundancy 
 
 **Errors Encountered/Fixed:**
 **Repository health**: The repo has zero open issues, consistent with my persistent memory — all previously tracked work has been resolved.
+
+## Session: 2026-02-09T21:55:39+02:00
+
+### Task: discussion #endpoint
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+   - **Zero open issues** — consistent with my persistent memory; all previously tracked work has been resolved
+3. **Permanently Resolved Items** (per my memory — DO NOT re-review):
+   - Issue #52 (CI with race detection) — CLOSED, resolved by PR #40
