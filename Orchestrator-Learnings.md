@@ -9382,3 +9382,17 @@ Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompres
 All substantive follow-up issues have been **CLOSED** as resolved:
 - **Issue #182** (Flaky concurrent tests) — CLOSED, resolved
 - **Issue #185** (CurveOrder/HalfCurveOrder mutable `*big.Int`) — CLOSED, resolved
+
+## Session: 2026-02-10T18:25:01+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** ✅ **Already reviewed and resolved**
+Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
+All substantive follow-up issues have been **CLOSED** as resolved:
+- **Issue #182** (Flaky concurrent tests) — CLOSED, resolved
+- **Issue #185** (CurveOrder/HalfCurveOrder mutable `*big.Int`) — CLOSED, resolved
