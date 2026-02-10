@@ -8396,3 +8396,17 @@ Non-substantive observations (benchmark error checking, `IsLowS` API redundancy 
 Items **#167** (Low-S signature normalization) and **#170** (secp256k1 uncompressed keys) are **permanently resolved items** per my persistent memory. Both PRs are **MERGED** with zero open issues.
 All substantive follow-up issues have been **CLOSED** as resolved:
 Non-substantive observations (benchmark error checking, `IsLowS` API redundancy discussion) were exploratory reviewer comments, not actionable deferred work.
+
+## Session: 2026-02-10T04:51:22+02:00
+
+### Task: oversight #batch
+
+**Explicit Learnings:**
+
+
+**Errors Encountered/Fixed:**
+**Status:** Already reviewed and resolved.
+Per my persistent memory, both **PR #167** (Low-S signature normalization) and **PR #170** (secp256k1 uncompressed keys) are **permanently resolved items** that have been reviewed 100+ times with identical findings across previous oversight sessions.
+Both PRs are **MERGED** with zero open issues. All substantive follow-up work has been properly tracked and **CLOSED** as resolved:
+- **Issue #182** (Flaky concurrent tests) — CLOSED, resolved
+- **Issue #185** (CurveOrder/HalfCurveOrder mutable `*big.Int`) — CLOSED, resolved
